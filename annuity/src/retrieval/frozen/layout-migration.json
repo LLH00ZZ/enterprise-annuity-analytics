@@ -1,0 +1,82 @@
+{
+  "previous_version": "be96bcc5ae06340efdaf",
+  "version": "6937be51ec2c3b1c2565",
+  "files": {
+    "src/workspace.py": {
+      "before": "7136201a0240ac91a711110a147b306684be428e2ecac6c841f0dde5b78650f2",
+      "after": "edfc737edeac0f38b5dcfd038b3037003999f77d7df573fef4f0e0318241e668"
+    },
+    "src/crawler/crawler.py": {
+      "before": "a211d0586779109754789594b0f41120b4d50fd328b6c26d6e1ea10c5236e267",
+      "after": "5dceff56270361ea0ff8c4793ede873ad8b2401e92a352a1c063c8e7a4f341b5"
+    },
+    "src/cleaning/mapping25.py": {
+      "before": "c86ccb28461467f9d9144fc92f297fa80c77d25dad1495ed46dae248f7de8fa4",
+      "after": "0b6854bdde9a47f392ce8cfb03c5680c0132b35d135881d3375a0f46897a62bc"
+    },
+    "src/cleaning/scope_probe.py": {
+      "before": "4b45dbda15218fb8df1021c0dc81f317d77ae8c8de80da849fa60a0d97144820",
+      "after": "7bc7c8aeb05e873fad7e806ce406b56d08e18a727eb3181b41d10bb8a5a83086"
+    },
+    "src/database/db24.py": {
+      "before": "2eeee0a02944b8e0f9cbfda63c3396329422395b459c608d1e310763a7ca17c6",
+      "after": "43242a09833eae12dcb244daca41af1da70fa18f1bc730170bac860050a39895"
+    },
+    "src/database/docs24.py": {
+      "before": "359c42d0c3d2e72b97084f49fc28720e62b7903330f32d1b6d3bc0545c837754",
+      "after": "6f9ff48aa3f4ea12828303600f1bbb4f6bcd7e5430f36d8b9aff0ab69b6d192c"
+    },
+    "src/database/query_example.py": {
+      "before": "b1f1c848a2dd392b3c67ce6bc59d65ee62264e161f4bf3d019bf2a7555120814",
+      "after": "04b98f3e3ce2d6820d9ce57da9278536312994640cb959aa832ce1767529e7d3"
+    },
+    "src/database/report28.py": {
+      "before": "1f7eb74e2dafe37177531ad53a749269f54ba53c6b91682544c6d134aa89f721",
+      "after": "07275809bc74ff0c91246ce24e2230916ad3d1fec03de6013a2ac766b6cedf81"
+    },
+    "src/query/catalog29.py": {
+      "before": "9780c40287b30a0fc5216cc7b3dd7a7d5afc42bcd761e03d1f87a8ae520991c6",
+      "after": "70cb23bcb192db82333f8ea1da511fe672145af0015ef2cf4808f6ae3e809444"
+    },
+    "src/query/chain29.py": {
+      "before": "b826619affb1f32c0b64ee8b99e3206a8022e08eba069423b1c118385d5f001d",
+      "after": "2c7a2780c60ec5f12ea662c55b25dc9e8fe0b538c46ec95b7a2870e6d3ab9031"
+    },
+    "src/query/model29.py": {
+      "before": "168a420dcfb134a73c248ca157553e8bcb37866ec9a6df5c3ef3bea5fb3eb891",
+      "after": "37f1b73e0fe243c7e8972918a3ad417d6ddd4f02108513f0dd7c72758fa3aa88"
+    },
+    "src/query/probe29.py": {
+      "before": "3a83aa5b6f6f4bac86da388b416a1fde47c69244921b5530e2a798806eac3129",
+      "after": "31ef25dd2f83554561508455179a7a321de1e70b86f6bbe783d839f47ac28c9f"
+    },
+    "src/query/README.md": {
+      "before": "2299b67475081a8dea31154f87c6300671419244b62d3521215260b08234d86a",
+      "after": "809704af54fb6108d678eef0167da7289eadfa66b340bc3e736e7ac497848526"
+    },
+    "src/query/report29.py": {
+      "before": "254a87acedbb0612fef1387cf95cc349010e4bc6de5c6b6feae8baa38cd1bad4",
+      "after": "d110b7b5f32853fd80495b75e2acfde8e9b295bfbe31ad4951f4ce42aa162ecb"
+    },
+    "src/query/run29.py": {
+      "before": "4b77ca333a6387cd6ec7d27e555e5930c9797f95e91345f52737a8d6358a3429",
+      "after": "eacbd49da0ae7105f13ba6f38142e232c216bb8da0db299ea56ac4914a724aea"
+    },
+    "src/query/knowledge/examples.version": {
+      "before": "4bfe0245b767e4a3abcf4507268124bbda6ee184c78cbcab31a9278f632cd3a8",
+      "after": "460b4f06223d9b893015a4bb527e184af016c06af901478e78f1bbf1ba9c3c1b"
+    },
+    "src/query/knowledge/manifest.json": {
+      "before": "8eee9b14bcb480afce8d884eaca501505be8e958c8c6a835f7a16800ab9dc0e4",
+      "after": "f1c1a2117ddbfcf73da59a5685f74e418dcc71ab7664dd3d74a65f47a358d0e4"
+    },
+    "src/query/reports/chain.json": {
+      "before": "484cd8041fcd1204e11e7a0b154aabf3e65f03cdfa4d74adf42d19ed0500084e",
+      "after": "8a67f7ec243a6559bae39ab2dd1d4cc6f556b3375cea8778100c99cbde95e335"
+    },
+    "src/query/reports/upstream-before.json": {
+      "before": "4b0c8bb976b2c6c07ab1b6219c1d6a4cf3a5ad27d64b1b9c769c2fdb4de86f3c",
+      "after": "a40d183c2e96983617de8f03e50af10ad997128bcf2bfb9882007b13b76153f2"
+    }
+  }
+}

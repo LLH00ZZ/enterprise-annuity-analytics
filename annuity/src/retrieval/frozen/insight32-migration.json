@@ -1,0 +1,6 @@
+{
+  "src/query/web/app.js": {
+    "before": "acfe4f48e125611431c399b22c894cd2fee64d929cc79e1c75e720d29fa32213",
+    "after": "18954349bc6d3bd6f006c60190de0d8bcafe9f4253e48ca0da8c20279d2015a2"
+  }
+}
