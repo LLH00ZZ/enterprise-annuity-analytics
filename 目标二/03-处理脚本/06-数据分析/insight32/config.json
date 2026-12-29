@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "automatic": true,
+  "model": "deepseek-v4-flash",
+  "deadline": 12,
+  "workers": 2,
+  "ttl": 600,
+  "limit": 100
+}

@@ -1,0 +1,147 @@
+{
+  "enterprise_count": {
+    "label": "建立企业数",
+    "unit": "个",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "employee_wan": {
+    "label": "参加职工数",
+    "unit": "万人",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "accumulated_yi": {
+    "label": "积累基金",
+    "unit": "亿元",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "operating_assets_yi": {
+    "label": "运作资产",
+    "unit": "亿元",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "assets_wan": {
+    "label": "管理规模",
+    "unit": "万元",
+    "formula": "全部组合资产金额"
+  },
+  "portfolio_count": {
+    "label": "全部组合数",
+    "unit": "个",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "delta_wan": {
+    "label": "规模环比增量",
+    "unit": "万元",
+    "formula": "当季规模 - 上一自然季规模"
+  },
+  "qoq_pct": {
+    "label": "规模环比增长率",
+    "unit": "%",
+    "formula": "环比增量 / 上季规模 * 100"
+  },
+  "yoy_pct": {
+    "label": "规模同比增长率",
+    "unit": "%",
+    "formula": "同比增量 / 上年同季规模 * 100"
+  },
+  "yoy_wan": {
+    "label": "规模同比增量",
+    "unit": "万元",
+    "formula": "本季规模 - 上年同季规模"
+  },
+  "share_pct": {
+    "label": "市场份额",
+    "unit": "%",
+    "formula": "机构规模 / 当季全体规模 * 100"
+  },
+  "share_change_pp": {
+    "label": "份额环比变化",
+    "unit": "个百分点",
+    "formula": "当季份额减上季份额"
+  },
+  "cr5_pct": {
+    "label": "行业集中度 CR5",
+    "unit": "%",
+    "formula": "规模前五家合计 / 完整行业规模 * 100"
+  },
+  "rank": {
+    "label": "行业排名",
+    "unit": "名",
+    "formula": "1 + 严格大于目标的同口径机构数"
+  },
+  "mean_wan": {
+    "label": "平均组合规模",
+    "unit": "万元",
+    "formula": "规模 / 全部组合数"
+  },
+  "return_pct": {
+    "label": "收益率",
+    "unit": "%",
+    "formula": "按实际期间读取披露的加权收益率，百分数原值"
+  },
+  "sample_count": {
+    "label": "样本组合数",
+    "unit": "个",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "sample_assets_wan": {
+    "label": "样本资产",
+    "unit": "万元",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "peer_median_pct": {
+    "label": "同业中位数",
+    "unit": "%",
+    "formula": "排除本机构后有效收益率的中位数"
+  },
+  "vs_median_pp": {
+    "label": "相对同业中位数",
+    "unit": "个百分点",
+    "formula": "自身收益率减同业中位数"
+  },
+  "difference_pp": {
+    "label": "收益差",
+    "unit": "个百分点",
+    "formula": "同口径首家收益率减第二家"
+  },
+  "valid_count": {
+    "label": "有效机构数",
+    "unit": "家",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "previous_wan": {
+    "label": "上季管理规模",
+    "unit": "万元",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "assets_100": {
+    "label": "管理规模定点值",
+    "unit": "0.01万元",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "return_scaled": {
+    "label": "收益率定点值",
+    "unit": "0.0001%",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "assets_yi": {
+    "label": "管理规模",
+    "unit": "亿元",
+    "formula": "原始万元 / 10000"
+  },
+  "total_wan": {
+    "label": "行业管理规模",
+    "unit": "万元",
+    "formula": "披露字段或已审核业务函数"
+  },
+  "period_gain_pct": {
+    "label": "区间增长率",
+    "unit": "%",
+    "formula": "区间增量 / 区间首季 * 100"
+  },
+  "period_gain_wan": {
+    "label": "区间增量",
+    "unit": "万元",
+    "formula": "区间末季减首季"
+  }
+}

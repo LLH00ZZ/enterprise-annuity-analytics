@@ -1,0 +1,7 @@
+.deps/
+.tmp/
+__pycache__/
+reports/requests.jsonl
+knowledge/*.part
+knowledge/business.sqlite
+

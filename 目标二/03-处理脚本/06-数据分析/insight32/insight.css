@@ -1,0 +1,14 @@
+#insight32{margin:18px 0 22px;padding:16px 20px;background:#f3f7f5;border-left:3px solid #40736a;border-radius:3px 10px 10px 3px;overflow-wrap:anywhere}
+#insight32 .head32{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#174d4c}
+#insight32 .head32 strong{font-size:17px}
+#insight32 label,#insight32 .scope32,#insight32 .note32,#insight32 summary,#insight32 .sources32{font-size:13px;color:#526966}
+#insight32 input{vertical-align:middle;accent-color:#246759}
+#insight32 .scope32{margin:3px 0 11px}
+#insight32 .claim32{padding:9px 0;border-top:1px solid #dce6df}
+#insight32 summary{margin-top:3px;color:#24655e}
+#insight32 details{margin:0;padding:0;border:none}
+#insight32 p{margin:6px 0}
+#insight32 .sources32{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:5px;max-height:170px;overflow:auto}
+#insight32 a{color:#235953;text-underline-offset:3px;padding:3px 0}
+#insight32 .loading32{color:#42645d}
+@media(max-width:620px){#insight32{padding:12px}#insight32 label{font-size:12px}}

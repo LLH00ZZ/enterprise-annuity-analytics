@@ -1,0 +1,5 @@
+{
+  "mode": "enhanced",
+  "rerank_families": [],
+  "sql_rerank": false
+}

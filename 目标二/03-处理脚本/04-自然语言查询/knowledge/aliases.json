@@ -1,0 +1,538 @@
+[
+  {
+    "manager_id": "M01",
+    "short_name": "海富通基金",
+    "full_name": "海富通基金管理有限公司",
+    "alias_raw": "海富通基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M01",
+    "short_name": "海富通基金",
+    "full_name": "海富通基金管理有限公司",
+    "alias_raw": "海富通基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M02",
+    "short_name": "华夏基金",
+    "full_name": "华夏基金管理有限公司",
+    "alias_raw": "华夏基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M02",
+    "short_name": "华夏基金",
+    "full_name": "华夏基金管理有限公司",
+    "alias_raw": "华夏基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M03",
+    "short_name": "南方基金",
+    "full_name": "南方基金管理股份有限公司",
+    "alias_raw": "南方基金管理股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M03",
+    "short_name": "南方基金",
+    "full_name": "南方基金管理股份有限公司",
+    "alias_raw": "南方基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M04",
+    "short_name": "易方达基金",
+    "full_name": "易方达基金管理有限公司",
+    "alias_raw": "易方达基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M04",
+    "short_name": "易方达基金",
+    "full_name": "易方达基金管理有限公司",
+    "alias_raw": "易方达基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M05",
+    "short_name": "嘉实基金",
+    "full_name": "嘉实基金管理有限公司",
+    "alias_raw": "嘉实基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M05",
+    "short_name": "嘉实基金",
+    "full_name": "嘉实基金管理有限公司",
+    "alias_raw": "嘉实基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M06",
+    "short_name": "招商基金",
+    "full_name": "招商基金管理有限公司",
+    "alias_raw": "招商基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M06",
+    "short_name": "招商基金",
+    "full_name": "招商基金管理有限公司",
+    "alias_raw": "招商基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M07",
+    "short_name": "富国基金",
+    "full_name": "富国基金管理有限公司",
+    "alias_raw": "富国基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M07",
+    "short_name": "富国基金",
+    "full_name": "富国基金管理有限公司",
+    "alias_raw": "富国基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M08",
+    "short_name": "博时基金",
+    "full_name": "博时基金管理有限公司",
+    "alias_raw": "博时基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M08",
+    "short_name": "博时基金",
+    "full_name": "博时基金管理有限公司",
+    "alias_raw": "博时基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M09",
+    "short_name": "银华基金",
+    "full_name": "银华基金管理股份有限公司",
+    "alias_raw": "银华基金管理股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M09",
+    "short_name": "银华基金",
+    "full_name": "银华基金管理股份有限公司",
+    "alias_raw": "银华基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M10",
+    "short_name": "中金公司",
+    "full_name": "中国国际金融股份有限公司",
+    "alias_raw": "中国国际金融股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M10",
+    "short_name": "中金公司",
+    "full_name": "中国国际金融股份有限公司",
+    "alias_raw": "中金公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M11",
+    "short_name": "中信证券",
+    "full_name": "中信证券股份有限公司",
+    "alias_raw": "中信证券股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M11",
+    "short_name": "中信证券",
+    "full_name": "中信证券股份有限公司",
+    "alias_raw": "中信证券",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M12",
+    "short_name": "华泰资产",
+    "full_name": "华泰资产管理有限公司",
+    "alias_raw": "华泰资产管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M12",
+    "short_name": "华泰资产",
+    "full_name": "华泰资产管理有限公司",
+    "alias_raw": "华泰资产",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M13",
+    "short_name": "平安养老",
+    "full_name": "平安养老保险股份有限公司",
+    "alias_raw": "平安养老保险股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M13",
+    "short_name": "平安养老",
+    "full_name": "平安养老保险股份有限公司",
+    "alias_raw": "平安养老",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M14",
+    "short_name": "太平养老",
+    "full_name": "太平养老保险股份有限公司",
+    "alias_raw": "太平养老保险股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M14",
+    "short_name": "太平养老",
+    "full_name": "太平养老保险股份有限公司",
+    "alias_raw": "太平养老",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M15",
+    "short_name": "国泰基金",
+    "full_name": "国泰基金管理有限公司",
+    "alias_raw": "国泰基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M15",
+    "short_name": "国泰基金",
+    "full_name": "国泰基金管理有限公司",
+    "alias_raw": "国泰基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M16",
+    "short_name": "工银瑞信基金",
+    "full_name": "工银瑞信基金管理有限公司",
+    "alias_raw": "工银瑞信基金管理有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M16",
+    "short_name": "工银瑞信基金",
+    "full_name": "工银瑞信基金管理有限公司",
+    "alias_raw": "工银瑞信基金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M17",
+    "short_name": "泰康资产",
+    "full_name": "泰康资产管理有限责任公司",
+    "alias_raw": "泰康资产管理有限责任公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M17",
+    "short_name": "泰康资产",
+    "full_name": "泰康资产管理有限责任公司",
+    "alias_raw": "泰康资产",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M18",
+    "short_name": "长江养老",
+    "full_name": "长江养老保险股份有限公司",
+    "alias_raw": "长江养老保险股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M18",
+    "short_name": "长江养老",
+    "full_name": "长江养老保险股份有限公司",
+    "alias_raw": "长江养老",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M19",
+    "short_name": "国寿养老",
+    "full_name": "中国人寿养老保险股份有限公司",
+    "alias_raw": "中国人寿养老保险股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M19",
+    "short_name": "国寿养老",
+    "full_name": "中国人寿养老保险股份有限公司",
+    "alias_raw": "国寿养老",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M20",
+    "short_name": "建信养老金",
+    "full_name": "建信养老金管理有限责任公司",
+    "alias_raw": "建信养老金管理有限责任公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M20",
+    "short_name": "建信养老金",
+    "full_name": "建信养老金管理有限责任公司",
+    "alias_raw": "建信养老金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M21",
+    "short_name": "人保养老",
+    "full_name": "中国人民养老保险有限责任公司",
+    "alias_raw": "中国人民养老保险有限责任公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M21",
+    "short_name": "人保养老",
+    "full_name": "中国人民养老保险有限责任公司",
+    "alias_raw": "人保养老",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M22",
+    "short_name": "新华养老",
+    "full_name": "新华养老保险股份有限公司",
+    "alias_raw": "新华养老保险股份有限公司",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M22",
+    "short_name": "新华养老",
+    "full_name": "新华养老保险股份有限公司",
+    "alias_raw": "新华养老",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M07",
+    "short_name": "富国基金",
+    "full_name": "富国基金管理有限公司",
+    "alias_raw": "富国基金有限公司",
+    "valid_from": "2025Q1",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M01",
+    "short_name": "海富通基金",
+    "full_name": "海富通基金管理有限公司",
+    "alias_raw": "海富通",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M02",
+    "short_name": "华夏基金",
+    "full_name": "华夏基金管理有限公司",
+    "alias_raw": "华夏",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M03",
+    "short_name": "南方基金",
+    "full_name": "南方基金管理股份有限公司",
+    "alias_raw": "南方",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M04",
+    "short_name": "易方达基金",
+    "full_name": "易方达基金管理有限公司",
+    "alias_raw": "易方达",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M05",
+    "short_name": "嘉实基金",
+    "full_name": "嘉实基金管理有限公司",
+    "alias_raw": "嘉实",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M06",
+    "short_name": "招商基金",
+    "full_name": "招商基金管理有限公司",
+    "alias_raw": "招商",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M07",
+    "short_name": "富国基金",
+    "full_name": "富国基金管理有限公司",
+    "alias_raw": "富国",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M08",
+    "short_name": "博时基金",
+    "full_name": "博时基金管理有限公司",
+    "alias_raw": "博时",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M09",
+    "short_name": "银华基金",
+    "full_name": "银华基金管理股份有限公司",
+    "alias_raw": "银华",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M10",
+    "short_name": "中金公司",
+    "full_name": "中国国际金融股份有限公司",
+    "alias_raw": "中金",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M11",
+    "short_name": "中信证券",
+    "full_name": "中信证券股份有限公司",
+    "alias_raw": "中信",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M12",
+    "short_name": "华泰资产",
+    "full_name": "华泰资产管理有限公司",
+    "alias_raw": "华泰",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M13",
+    "short_name": "平安养老",
+    "full_name": "平安养老保险股份有限公司",
+    "alias_raw": "平安",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M14",
+    "short_name": "太平养老",
+    "full_name": "太平养老保险股份有限公司",
+    "alias_raw": "太平",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M15",
+    "short_name": "国泰基金",
+    "full_name": "国泰基金管理有限公司",
+    "alias_raw": "国泰",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M16",
+    "short_name": "工银瑞信基金",
+    "full_name": "工银瑞信基金管理有限公司",
+    "alias_raw": "工银瑞信",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M17",
+    "short_name": "泰康资产",
+    "full_name": "泰康资产管理有限责任公司",
+    "alias_raw": "泰康",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M18",
+    "short_name": "长江养老",
+    "full_name": "长江养老保险股份有限公司",
+    "alias_raw": "长江",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M19",
+    "short_name": "国寿养老",
+    "full_name": "中国人寿养老保险股份有限公司",
+    "alias_raw": "国寿",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M20",
+    "short_name": "建信养老金",
+    "full_name": "建信养老金管理有限责任公司",
+    "alias_raw": "建信",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M21",
+    "short_name": "人保养老",
+    "full_name": "中国人民养老保险有限责任公司",
+    "alias_raw": "人保",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  },
+  {
+    "manager_id": "M22",
+    "short_name": "新华养老",
+    "full_name": "新华养老保险股份有限公司",
+    "alias_raw": "新华",
+    "valid_from": "2021Q3",
+    "valid_to": "2026Q3"
+  }
+]

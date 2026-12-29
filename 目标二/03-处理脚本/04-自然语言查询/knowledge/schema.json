@@ -1,0 +1,734 @@
+{
+  "v_industry_overview": {
+    "grain": "全国每季",
+    "columns": {
+      "report_q": {
+        "type": "TEXT",
+        "label": "report_q",
+        "unit": ""
+      },
+      "record_id": {
+        "type": "INTEGER",
+        "label": "record_id",
+        "unit": ""
+      },
+      "asset_label": {
+        "type": "TEXT",
+        "label": "asset_label",
+        "unit": ""
+      },
+      "enterprise_count": {
+        "type": "INTEGER",
+        "label": "建立企业数",
+        "unit": "个"
+      },
+      "enterprise_count_yoy_delta": {
+        "type": "TEXT",
+        "label": "enterprise_count_yoy_delta",
+        "unit": ""
+      },
+      "enterprise_count_yoy_pct": {
+        "type": "TEXT",
+        "label": "enterprise_count_yoy_pct",
+        "unit": ""
+      },
+      "enterprise_count_yoy_reason": {
+        "type": "TEXT",
+        "label": "enterprise_count_yoy_reason",
+        "unit": ""
+      },
+      "enterprise_count_qoq_delta": {
+        "type": "TEXT",
+        "label": "enterprise_count_qoq_delta",
+        "unit": ""
+      },
+      "enterprise_count_qoq_pct": {
+        "type": "TEXT",
+        "label": "enterprise_count_qoq_pct",
+        "unit": ""
+      },
+      "enterprise_count_qoq_reason": {
+        "type": "TEXT",
+        "label": "enterprise_count_qoq_reason",
+        "unit": ""
+      },
+      "employee_wan": {
+        "type": "TEXT",
+        "label": "参加职工数",
+        "unit": "万人"
+      },
+      "employee_wan_yoy_delta": {
+        "type": "TEXT",
+        "label": "employee_wan_yoy_delta",
+        "unit": ""
+      },
+      "employee_wan_yoy_pct": {
+        "type": "TEXT",
+        "label": "employee_wan_yoy_pct",
+        "unit": ""
+      },
+      "employee_wan_yoy_reason": {
+        "type": "TEXT",
+        "label": "employee_wan_yoy_reason",
+        "unit": ""
+      },
+      "employee_wan_qoq_delta": {
+        "type": "TEXT",
+        "label": "employee_wan_qoq_delta",
+        "unit": ""
+      },
+      "employee_wan_qoq_pct": {
+        "type": "TEXT",
+        "label": "employee_wan_qoq_pct",
+        "unit": ""
+      },
+      "employee_wan_qoq_reason": {
+        "type": "TEXT",
+        "label": "employee_wan_qoq_reason",
+        "unit": ""
+      },
+      "accumulated_yi": {
+        "type": "TEXT",
+        "label": "积累基金",
+        "unit": "亿元"
+      },
+      "accumulated_yi_yoy_delta": {
+        "type": "TEXT",
+        "label": "accumulated_yi_yoy_delta",
+        "unit": ""
+      },
+      "accumulated_yi_yoy_pct": {
+        "type": "TEXT",
+        "label": "accumulated_yi_yoy_pct",
+        "unit": ""
+      },
+      "accumulated_yi_yoy_reason": {
+        "type": "TEXT",
+        "label": "accumulated_yi_yoy_reason",
+        "unit": ""
+      },
+      "accumulated_yi_qoq_delta": {
+        "type": "TEXT",
+        "label": "accumulated_yi_qoq_delta",
+        "unit": ""
+      },
+      "accumulated_yi_qoq_pct": {
+        "type": "TEXT",
+        "label": "accumulated_yi_qoq_pct",
+        "unit": ""
+      },
+      "accumulated_yi_qoq_reason": {
+        "type": "TEXT",
+        "label": "accumulated_yi_qoq_reason",
+        "unit": ""
+      },
+      "operating_assets_yi": {
+        "type": "TEXT",
+        "label": "运作资产",
+        "unit": "亿元"
+      },
+      "operating_assets_yi_yoy_delta": {
+        "type": "TEXT",
+        "label": "operating_assets_yi_yoy_delta",
+        "unit": ""
+      },
+      "operating_assets_yi_yoy_pct": {
+        "type": "TEXT",
+        "label": "operating_assets_yi_yoy_pct",
+        "unit": ""
+      },
+      "operating_assets_yi_yoy_reason": {
+        "type": "TEXT",
+        "label": "operating_assets_yi_yoy_reason",
+        "unit": ""
+      },
+      "operating_assets_yi_qoq_delta": {
+        "type": "TEXT",
+        "label": "operating_assets_yi_qoq_delta",
+        "unit": ""
+      },
+      "operating_assets_yi_qoq_pct": {
+        "type": "TEXT",
+        "label": "operating_assets_yi_qoq_pct",
+        "unit": ""
+      },
+      "operating_assets_yi_qoq_reason": {
+        "type": "TEXT",
+        "label": "operating_assets_yi_qoq_reason",
+        "unit": ""
+      }
+    },
+    "count": 20
+  },
+  "v_manager_scale": {
+    "grain": "当季每家规模",
+    "columns": {
+      "manager_id": {
+        "type": "TEXT",
+        "label": "manager_id",
+        "unit": ""
+      },
+      "name": {
+        "type": "TEXT",
+        "label": "name",
+        "unit": ""
+      },
+      "assets_wan": {
+        "type": "TEXT",
+        "label": "管理规模",
+        "unit": "万元"
+      },
+      "portfolio_count": {
+        "type": "INTEGER",
+        "label": "全部组合数",
+        "unit": "个"
+      },
+      "previous_wan": {
+        "type": "TEXT",
+        "label": "上季管理规模",
+        "unit": "万元"
+      },
+      "delta_wan": {
+        "type": "TEXT",
+        "label": "规模环比增量",
+        "unit": "万元"
+      },
+      "qoq_pct": {
+        "type": "TEXT",
+        "label": "规模环比增长率",
+        "unit": "%"
+      },
+      "share_pct": {
+        "type": "TEXT",
+        "label": "市场份额",
+        "unit": "%"
+      },
+      "share_change_pp": {
+        "type": "TEXT",
+        "label": "份额环比变化",
+        "unit": "个百分点"
+      },
+      "mean_wan": {
+        "type": "TEXT",
+        "label": "平均组合规模",
+        "unit": "万元"
+      },
+      "reason": {
+        "type": "TEXT",
+        "label": "reason",
+        "unit": ""
+      },
+      "assets_yi": {
+        "type": "TEXT",
+        "label": "管理规模",
+        "unit": "亿元"
+      },
+      "record_id": {
+        "type": "INTEGER",
+        "label": "record_id",
+        "unit": ""
+      },
+      "report_q": {
+        "type": "TEXT",
+        "label": "report_q",
+        "unit": ""
+      },
+      "assets_100": {
+        "type": "INTEGER",
+        "label": "管理规模定点值",
+        "unit": "0.01万元"
+      },
+      "delta_100": {
+        "type": "INTEGER",
+        "label": "delta_100",
+        "unit": ""
+      },
+      "total_wan": {
+        "type": "TEXT",
+        "label": "行业管理规模",
+        "unit": "万元"
+      },
+      "yoy_pct": {
+        "type": "TEXT",
+        "label": "规模同比增长率",
+        "unit": "%"
+      },
+      "yoy_wan": {
+        "type": "TEXT",
+        "label": "规模同比增量",
+        "unit": "万元"
+      },
+      "cr5_pct": {
+        "type": "TEXT",
+        "label": "行业集中度 CR5",
+        "unit": "%"
+      },
+      "valid_count": {
+        "type": "INTEGER",
+        "label": "有效机构数",
+        "unit": "家"
+      }
+    },
+    "count": 440
+  },
+  "v_manager_scale_rank": {
+    "grain": "当季每家规模及全行业排名",
+    "columns": {
+      "manager_id": {
+        "type": "TEXT",
+        "label": "manager_id",
+        "unit": ""
+      },
+      "name": {
+        "type": "TEXT",
+        "label": "name",
+        "unit": ""
+      },
+      "assets_wan": {
+        "type": "TEXT",
+        "label": "管理规模",
+        "unit": "万元"
+      },
+      "portfolio_count": {
+        "type": "INTEGER",
+        "label": "全部组合数",
+        "unit": "个"
+      },
+      "previous_wan": {
+        "type": "TEXT",
+        "label": "上季管理规模",
+        "unit": "万元"
+      },
+      "delta_wan": {
+        "type": "TEXT",
+        "label": "规模环比增量",
+        "unit": "万元"
+      },
+      "qoq_pct": {
+        "type": "TEXT",
+        "label": "规模环比增长率",
+        "unit": "%"
+      },
+      "share_pct": {
+        "type": "TEXT",
+        "label": "市场份额",
+        "unit": "%"
+      },
+      "share_change_pp": {
+        "type": "TEXT",
+        "label": "份额环比变化",
+        "unit": "个百分点"
+      },
+      "mean_wan": {
+        "type": "TEXT",
+        "label": "平均组合规模",
+        "unit": "万元"
+      },
+      "rank": {
+        "type": "INTEGER",
+        "label": "行业排名",
+        "unit": "名"
+      },
+      "reason": {
+        "type": "TEXT",
+        "label": "reason",
+        "unit": ""
+      },
+      "assets_yi": {
+        "type": "TEXT",
+        "label": "管理规模",
+        "unit": "亿元"
+      },
+      "record_id": {
+        "type": "INTEGER",
+        "label": "record_id",
+        "unit": ""
+      },
+      "report_q": {
+        "type": "TEXT",
+        "label": "report_q",
+        "unit": ""
+      },
+      "assets_100": {
+        "type": "INTEGER",
+        "label": "管理规模定点值",
+        "unit": "0.01万元"
+      },
+      "delta_100": {
+        "type": "INTEGER",
+        "label": "delta_100",
+        "unit": ""
+      },
+      "total_wan": {
+        "type": "TEXT",
+        "label": "行业管理规模",
+        "unit": "万元"
+      },
+      "yoy_pct": {
+        "type": "TEXT",
+        "label": "规模同比增长率",
+        "unit": "%"
+      },
+      "yoy_wan": {
+        "type": "TEXT",
+        "label": "规模同比增量",
+        "unit": "万元"
+      },
+      "cr5_pct": {
+        "type": "TEXT",
+        "label": "行业集中度 CR5",
+        "unit": "%"
+      },
+      "valid_count": {
+        "type": "INTEGER",
+        "label": "有效机构数",
+        "unit": "家"
+      }
+    },
+    "count": 440
+  },
+  "v_manager_performance": {
+    "grain": "每季每家每类每口径业绩",
+    "columns": {
+      "manager_id": {
+        "type": "TEXT",
+        "label": "manager_id",
+        "unit": ""
+      },
+      "name": {
+        "type": "TEXT",
+        "label": "name",
+        "unit": ""
+      },
+      "return_pct": {
+        "type": "TEXT",
+        "label": "收益率",
+        "unit": "%"
+      },
+      "sample_count": {
+        "type": "INTEGER",
+        "label": "样本组合数",
+        "unit": "个"
+      },
+      "sample_assets_wan": {
+        "type": "TEXT",
+        "label": "样本资产",
+        "unit": "万元"
+      },
+      "peer_median_pct": {
+        "type": "TEXT",
+        "label": "同业中位数",
+        "unit": "%"
+      },
+      "vs_median_pp": {
+        "type": "TEXT",
+        "label": "相对同业中位数",
+        "unit": "个百分点"
+      },
+      "basis_id": {
+        "type": "TEXT",
+        "label": "basis_id",
+        "unit": ""
+      },
+      "sample_rule_id": {
+        "type": "TEXT",
+        "label": "sample_rule_id",
+        "unit": ""
+      },
+      "method": {
+        "type": "TEXT",
+        "label": "method",
+        "unit": ""
+      },
+      "weight_dates": {
+        "type": "TEXT",
+        "label": "weight_dates",
+        "unit": ""
+      },
+      "record_id": {
+        "type": "INTEGER",
+        "label": "record_id",
+        "unit": ""
+      },
+      "report_q": {
+        "type": "TEXT",
+        "label": "report_q",
+        "unit": ""
+      },
+      "plan_type": {
+        "type": "TEXT",
+        "label": "plan_type",
+        "unit": ""
+      },
+      "portfolio_type": {
+        "type": "TEXT",
+        "label": "portfolio_type",
+        "unit": ""
+      },
+      "period_start": {
+        "type": "TEXT",
+        "label": "period_start",
+        "unit": ""
+      },
+      "period_end": {
+        "type": "TEXT",
+        "label": "period_end",
+        "unit": ""
+      },
+      "return_kind": {
+        "type": "TEXT",
+        "label": "return_kind",
+        "unit": ""
+      },
+      "return_scaled": {
+        "type": "INTEGER",
+        "label": "收益率定点值",
+        "unit": "0.0001%"
+      },
+      "return_pct_status": {
+        "type": "TEXT",
+        "label": "return_pct_status",
+        "unit": ""
+      },
+      "valid_count": {
+        "type": "INTEGER",
+        "label": "有效机构数",
+        "unit": "家"
+      },
+      "expected_count": {
+        "type": "INTEGER",
+        "label": "expected_count",
+        "unit": ""
+      }
+    },
+    "count": 3564
+  },
+  "v_manager_performance_rank": {
+    "grain": "同期间计划组合收益口径的每家排名",
+    "columns": {
+      "manager_id": {
+        "type": "TEXT",
+        "label": "manager_id",
+        "unit": ""
+      },
+      "name": {
+        "type": "TEXT",
+        "label": "name",
+        "unit": ""
+      },
+      "return_pct": {
+        "type": "TEXT",
+        "label": "收益率",
+        "unit": "%"
+      },
+      "rank": {
+        "type": "INTEGER",
+        "label": "行业排名",
+        "unit": "名"
+      },
+      "sample_count": {
+        "type": "INTEGER",
+        "label": "样本组合数",
+        "unit": "个"
+      },
+      "sample_assets_wan": {
+        "type": "TEXT",
+        "label": "样本资产",
+        "unit": "万元"
+      },
+      "peer_median_pct": {
+        "type": "TEXT",
+        "label": "同业中位数",
+        "unit": "%"
+      },
+      "vs_median_pp": {
+        "type": "TEXT",
+        "label": "相对同业中位数",
+        "unit": "个百分点"
+      },
+      "basis_id": {
+        "type": "TEXT",
+        "label": "basis_id",
+        "unit": ""
+      },
+      "sample_rule_id": {
+        "type": "TEXT",
+        "label": "sample_rule_id",
+        "unit": ""
+      },
+      "method": {
+        "type": "TEXT",
+        "label": "method",
+        "unit": ""
+      },
+      "weight_dates": {
+        "type": "TEXT",
+        "label": "weight_dates",
+        "unit": ""
+      },
+      "record_id": {
+        "type": "INTEGER",
+        "label": "record_id",
+        "unit": ""
+      },
+      "report_q": {
+        "type": "TEXT",
+        "label": "report_q",
+        "unit": ""
+      },
+      "plan_type": {
+        "type": "TEXT",
+        "label": "plan_type",
+        "unit": ""
+      },
+      "portfolio_type": {
+        "type": "TEXT",
+        "label": "portfolio_type",
+        "unit": ""
+      },
+      "period_start": {
+        "type": "TEXT",
+        "label": "period_start",
+        "unit": ""
+      },
+      "period_end": {
+        "type": "TEXT",
+        "label": "period_end",
+        "unit": ""
+      },
+      "return_kind": {
+        "type": "TEXT",
+        "label": "return_kind",
+        "unit": ""
+      },
+      "return_scaled": {
+        "type": "INTEGER",
+        "label": "收益率定点值",
+        "unit": "0.0001%"
+      },
+      "return_pct_status": {
+        "type": "TEXT",
+        "label": "return_pct_status",
+        "unit": ""
+      },
+      "valid_count": {
+        "type": "INTEGER",
+        "label": "有效机构数",
+        "unit": "家"
+      },
+      "expected_count": {
+        "type": "INTEGER",
+        "label": "expected_count",
+        "unit": ""
+      }
+    },
+    "count": 3564
+  },
+  "v_manager_info": {
+    "grain": "按机构与别名有效期",
+    "columns": {
+      "manager_id": {
+        "type": "TEXT",
+        "label": "manager_id",
+        "unit": ""
+      },
+      "short_name": {
+        "type": "TEXT",
+        "label": "short_name",
+        "unit": ""
+      },
+      "full_name": {
+        "type": "TEXT",
+        "label": "full_name",
+        "unit": ""
+      },
+      "alias_raw": {
+        "type": "TEXT",
+        "label": "alias_raw",
+        "unit": ""
+      },
+      "valid_from": {
+        "type": "TEXT",
+        "label": "valid_from",
+        "unit": ""
+      },
+      "valid_to": {
+        "type": "TEXT",
+        "label": "valid_to",
+        "unit": ""
+      }
+    },
+    "count": 67
+  },
+  "v_data_source": {
+    "grain": "发布记录逐字段证据",
+    "columns": {
+      "record_id": {
+        "type": "INTEGER",
+        "label": "record_id",
+        "unit": ""
+      },
+      "report_id": {
+        "type": "TEXT",
+        "label": "report_id",
+        "unit": ""
+      },
+      "field_name": {
+        "type": "TEXT",
+        "label": "field_name",
+        "unit": ""
+      },
+      "version": {
+        "type": "INTEGER",
+        "label": "version",
+        "unit": ""
+      },
+      "page": {
+        "type": "INTEGER",
+        "label": "page",
+        "unit": ""
+      },
+      "table_no": {
+        "type": "INTEGER",
+        "label": "table_no",
+        "unit": ""
+      },
+      "row_no": {
+        "type": "INTEGER",
+        "label": "row_no",
+        "unit": ""
+      },
+      "col_no": {
+        "type": "INTEGER",
+        "label": "col_no",
+        "unit": ""
+      },
+      "raw_text": {
+        "type": "TEXT",
+        "label": "raw_text",
+        "unit": ""
+      },
+      "unit_raw": {
+        "type": "TEXT",
+        "label": "unit_raw",
+        "unit": ""
+      },
+      "value_status": {
+        "type": "TEXT",
+        "label": "value_status",
+        "unit": ""
+      },
+      "dom_path": {
+        "type": "TEXT",
+        "label": "dom_path",
+        "unit": ""
+      },
+      "xml_path": {
+        "type": "TEXT",
+        "label": "xml_path",
+        "unit": ""
+      }
+    },
+    "count": 7343
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "null": {
+    "NO_SAMPLE": "无有效样本",
+    "DASH": "原表横线",
+    "NOT_DISCLOSED": "未披露",
+    "UNKNOWN_BASIS": "口径不明",
+    "MISSING_VALUE": "缺少记录",
+    "MISSING_PERIOD_OR_VALUE": "缺少基期或数值",
+    "NONPOSITIVE_BASE": "基数非正",
+    "ASSET_BASIS_CHANGED": "统计口径变化，不计算跨口径增幅"
+  },
+  "compare": [
+    "period_start",
+    "period_end",
+    "return_kind",
+    "plan_type",
+    "portfolio_type",
+    "basis_id",
+    "method",
+    "sample_rule_id",
+    "weight_dates",
+    "passive_included",
+    "eligibility_date"
+  ],
+  "rules": [
+    "仅有效值参与比较，保留真实零值",
+    "排名先确定同组全集，再筛机构",
+    "金额以万元计，亿元乘10000后比较",
+    "2025Q1起机构YTD取官网，滚动三年累计不能替代当年收益",
+    "区分样本和全部组合，收益差用百分点",
+    "不同资产口径不算增幅，增长率要求正基期",
+    "不得凭结果归因或预测未来"
+  ]
+}
