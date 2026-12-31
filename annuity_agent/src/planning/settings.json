@@ -1,0 +1,1 @@
+{"mode":"enabled","model":"deepseek-v4-flash","parallel":true,"aggregate":true,"rerank":false,"plan_timeout":6,"resolve_timeout":4,"deadline":20,"sql_calls":6,"batch_limit":6,"task_limit":8,"row_limit":500,"ttl":1800,"snapshot_ttl":600,"memory_limit":500}

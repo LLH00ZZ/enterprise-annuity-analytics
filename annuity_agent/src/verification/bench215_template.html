@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>企业年金问答实测｜问题与回答</title>
+<style>
+:root{--ink:#132f3c;--green:#086561;--deep:#073e42;--muted:#566e79;--paper:#fff;--tint:#eaf4f1;--rule:#d8e3e5;--bg:#f3f6f6;--warn:#9f461b;--font:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 var(--font);font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit;background:#fff;border:1px solid var(--rule);border-radius:6px;padding:6px 11px;cursor:pointer}
+button:hover:enabled,select:hover{border-color:#6e9a9a;background:#f2f8f6}button:disabled{color:#849499;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #609dcb;outline-offset:2px}
+h1,h2,h3,p,ul,ol{margin:0}a{color:var(--green);text-underline-offset:4px}small,.hint{color:var(--muted);font-size:12px}b,strong{font-weight:650}
+.top{background:#fff;border-bottom:1px solid var(--rule)}.frame{width:min(1420px,95%);margin:0 auto}
+header,.bar,.fluid,.nav,.score,.brand,.tools{display:flex;align-items:center}.fluid,.bar,header{justify-content:space-between;gap:10px}.brand,.tools,.nav{gap:10px}
+header{min-height:64px}.glyph{display:flex;align-items:flex-end;justify-content:center;gap:3px;border-radius:7px;height:32px;width:32px;background:var(--deep);padding:8px}
+.glyph i{display:block;width:3px;background:#fff}.glyph i:nth-child(1){height:60%}.glyph i:nth-child(2){height:100%}.glyph i:nth-child(3){height:80%}
+h1{font-size:18px;font-weight:700;letter-spacing:.02em}.top a{font-size:13px;text-decoration:none;padding:5px 6px}.top a:hover{text-decoration:underline}
+.stats{display:grid;grid-template-columns:1.3fr repeat(4,1fr) 1.1fr;align-items:center;background:var(--deep);color:#fff;margin:18px 0;border-radius:10px;overflow:hidden}
+.score{display:block;padding:12px 22px;position:relative}.score+.score:before{position:absolute;left:0;top:23%;height:54%;width:1px;background:#ffffff38;content:""}
+.score span{color:#bde1de;font-size:12px;display:block}.score strong{font:600 24px/1.4 "Segoe UI",var(--font);letter-spacing:.02em}
+.score em{font-size:13px;font-style:normal;color:#d2e8e4;margin-left:4px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:270px 1fr;align-items:start;gap:18px}
+aside,.paper{background:#fff;border:1px solid var(--rule);border-radius:10px;min-width:0}
+aside{padding:14px 10px;position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;scrollbar-width:thin}
+.asideTitle{padding:0 5px 11px;display:flex;align-items:center;justify-content:space-between}aside h2{font-size:16px}
+aside input{width:100%;cursor:text;background:#fafcfc;font-size:13px;padding:8px 9px;margin-bottom:6px}
+aside select{width:100%;font-size:13px;padding:7px 9px;margin-bottom:9px}
+#jump{display:none}.item{width:100%;display:flex;align-items:flex-start;gap:7px;padding:8px 6px;border:0;line-height:1.45;font-size:13px;text-align:left}
+.item span{font:600 12px/1.65 "Segoe UI",sans-serif;letter-spacing:.02em;color:var(--muted)}
+.item.active,.item.active:hover:enabled{background:var(--tint);font-weight:700;color:var(--green)}.item.active span{color:var(--green)}
+.item i{color:var(--warn);font-style:normal;font-weight:700;margin-left:auto}.item+ .item{margin-top:2px}.paper{padding:21px 26px 20px}
+.topic{color:var(--green);font-size:13px;font-weight:650}.case{margin:4px 0;font-size:22px;line-height:1.5}.guide{color:var(--muted);font-size:13px}
+.steps{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.step{padding:6px 13px;font-weight:550;font-size:13px;color:#546572;border-color:transparent}
+.step.current,.step.current:hover:enabled{background:var(--deep);color:#fff}.sep{color:#8faaaa}
+.bar{margin:15px 0 12px;padding:9px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.badge{padding:3px 7px;border-radius:4px;background:var(--tint);color:var(--green);font-size:12px;white-space:nowrap}.warning{color:var(--warn);background:#fff1e3}.error{color:#8b261d;background:#fff0ef}
+#voice{font-size:20px;line-height:1.55;overflow-wrap:anywhere;flex:1;min-width:0}.solid,.solid:hover:enabled{background:var(--green);color:#fff;border-color:var(--green)}.solid:hover:enabled{background:var(--deep)}
+#copy{flex-shrink:0}.subtle{font-size:12px;color:var(--muted);margin:5px 0 12px}.prev{font-size:13px;color:var(--muted);margin:0 0 8px}
+.answer{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.87;margin:8px 0;font-size:15px}.reply{background:#f7faf9;border-left:3px solid #57958c;padding:12px 15px;border-radius:0 7px 7px 0}
+.flag{margin:10px 0;padding:9px 12px;border-radius:6px}.section{margin-top:14px}
+.section h3,.caption{font-size:15px;font-weight:650;margin:6px 0}.caption{display:flex;gap:8px;align-items:center}.caption small{font-weight:400}
+.border{border:1px solid var(--rule);border-radius:7px;overflow:auto;max-height:390px;margin-top:7px;scrollbar-width:thin}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;white-space:nowrap}th{background:#eef4f5;color:#3c5966;font-size:12px;font-weight:600;text-align:left;position:sticky;top:0;z-index:2}
+th,td{padding:8px 12px}tr+tr td{border-top:1px solid #e8eeee}tr:hover td{background:#f7fbfa}td.num,th.num{text-align:right}
+.matrix th,.matrix td{padding:7px 12px}.matrix td:nth-child(-n+2){font-size:13px}.matrix .value{width:31%}
+.track{display:flex;align-items:center;gap:10px}.track b{font-size:14px;min-width:68px;text-align:right}.scale{background:#f0f4f5;height:8px;flex:1;min-width:36px;border-radius:2px;overflow:hidden}
+.scale i{display:block;height:100%;background:#23837d}.roll i{background:#5a79a2}.missing{text-align:right;font-size:12px;color:var(--muted)}
+summary{cursor:pointer;padding:10px 1px;font-size:14px;font-weight:600;color:#204d54}details{border-top:1px solid var(--rule);margin-top:12px}details p,details .border,details ul{margin-bottom:9px}
+li{margin:4px 0}ul{padding-left:20px}footer{padding:16px 0 30px;font-size:12px;line-height:1.8;color:var(--muted)}
+.nav{border-top:1px solid var(--rule);padding-top:13px;justify-content:space-between;flex-wrap:wrap}
+#method{margin:0 0 14px;padding:0 24px 18px;border:1px solid var(--rule);border-radius:8px;background:#fff;color:var(--ink)}
+#method[hidden]{display:none}#method h2{font-size:19px;margin:14px 0 7px}#method p{max-width:980px;margin:8px 0;line-height:1.8}
+#method .border{max-height:none}#method button{margin-top:10px}#method .jump-fail{margin:0;border:0;text-decoration:underline;padding:1px 0}
+#messages{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:10px 15px;background:#073f42;color:#fff;border-radius:7px;z-index:5;box-shadow:0 4px 12px #0001}
+#messages:empty{display:none}#list p{padding:6px}.nowrap{white-space:nowrap}.narrow{width:52px}.ghost{color:var(--muted)}
+@media(max-width:1100px){.grid{grid-template-columns:238px minmax(0,1fr);gap:12px}.frame{width:97%}.paper{padding:17px}.score{padding:12px 14px}.score strong{font-size:21px}.score em{font-size:11px}.brand small{display:none}.track b{min-width:58px}.track{gap:6px}}
+@media(max-width:850px){.grid{display:block}aside{position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;margin-bottom:12px}aside select,aside input{margin:0}#jump{display:block;grid-column:1/-1;background:var(--tint);font-weight:600;color:var(--green)}#list,.asideTitle{display:none}.stats{grid-template-columns:repeat(3,1fr);margin:12px 0}.score{padding:7px 13px}.score:nth-child(4):before{display:none}.score span{font-size:11px}.score strong{font-size:19px}.top a{display:none}.case{font-size:19px}h1{font-size:16px}#voice{font-size:18px}.frame{width:96%}}
+@media(max-width:520px){body{font-size:13px}.top header{min-height:52px}.brand{gap:7px}.glyph{height:25px;width:25px;gap:2px;padding:5px}.paper{padding:12px}.score{padding:7px 9px}.score strong{font-size:16px}.score em{font-size:10px;margin-left:2px}.step{padding:5px 8px}.bar{margin:9px 0 11px;gap:6px}.steps{gap:1px}.bar select{font-size:12px;padding:5px 6px}.answer{font-size:14px}.matrix .scale{display:none}.matrix th,.matrix td{padding:7px 5px;font-size:12px}.track b{font-size:12px;min-width:0;text-align:right}.track{justify-content:flex-end}.matrix td:nth-child(-n+2){font-size:12px}.matrix .value{width:auto}.missing{font-size:11px}.guide{font-size:12px}.nav small{display:none}.case{font-size:18px}#method{padding:0 12px 12px}.fluid{gap:6px}#voice{font-size:16px}button{font-size:12px;padding:6px 8px}}
+@media print{body{background:#fff}.frame{width:100%}aside,.nav,.tools,button,#copy{display:none!important}.grid{display:block}.stats,.paper{break-inside:avoid}.border{max-height:none;overflow:visible}.paper{border:0;padding:0}.stats{background:white;color:#111}.score span,.score em{color:#333}}
+</style>
+</head>
+<body>
+<div class="top"><header class="frame">
+<div class="brand"><div class="glyph" aria-hidden="true"><i></i><i></i><i></i></div><h1>企业年金问答实测</h1><small id="mode">本地结果快照</small></div>
+<div class="tools"><a href="README.md">问答全文</a><a href="answers.csv" download>导出 CSV</a><button id="metrics" aria-expanded="false" aria-controls="method">测评说明</button></div>
+</header></div>
+<div class="frame">
+<div id="stats" class="stats" aria-label="核心实测指标"></div>
+<section id="method" hidden></section>
+<div class="grid">
+<aside>
+<div class="asideTitle"><h2>演示场景</h2><small id="count"></small></div>
+<input id="search" type="search" placeholder="搜索问题或机构" aria-label="搜索场景和问题">
+<select id="filter" aria-label="按主题筛选"></select>
+<select id="jump" aria-label="切换场景"></select>
+<nav id="list" aria-label="题组列表"></nav>
+</aside>
+<main class="paper" id="paper">
+<div id="case"></div>
+<div class="bar"><div class="steps" id="steps" role="group" aria-label="切换提问轮次"></div><div class="tools"><select id="rep" aria-label="查看实测遍次"></select></div></div>
+<div id="body"></div>
+<div class="nav"><button id="previous">← 上一轮</button><small>用键盘 ← → 翻看同一段对话</small><button id="next" class="solid">下一轮 →</button></div>
+</main>
+</div>
+<footer>本地展示页使用保存的真实回答，切换问题不会请求模型。通过率只描述本题库覆盖的场景。<br>数据版本、逐轮结果和评分规则见 <a href="README.md">问答全文</a>。可下载 <a href="answers.csv" download>CSV</a> 或查阅 <a href="answers.json">实测 JSON</a> 和 <a href="frozen.json">冻结的参考答案</a>。</footer>
+</div>
+<div role="status" id="messages" aria-live="polite"></div>
+<noscript>本页需要 JavaScript。请用编辑器打开同目录里的 README.md 阅读问题和答案。</noscript>
+<script id="payload" type="application/json">__BENCH_DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('payload').textContent), cases=data.cases, s=data.summary;
+const h=x=>String(x??'').replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
+const pct=(v,n)=>(100*v/n).toFixed(1)+'%', score=(a,b)=>a+' / '+b, kind=v=>data.kinds[v]||v;
+const value=(v,u)=>v==null?'—':Number(v).toLocaleString('zh-CN',{maximumFractionDigits:6,minimumFractionDigits:u==='%'?2:0})+u;
+const status=x=>data.missing[x]||'缺失', mark=r=>r.strict?'通过':r.passed?'已回退或恢复':'需复核';
+const field=k=>data.fields[k]||[k,''];
+const namekey=k=>{let [a,p,c,t]=k.split('/');return [data.plans[p],data.categories[c],data.kinds[t],field(a)[0]].filter(Boolean).join(' · ')};
+let ci=0,ti=0,ri=0,timer,visible=cases;
+const message=t=>{$('messages').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('messages').textContent='',2100)};
+if(data.preview)$('mode').textContent='开发试跑 · 仅用于版式检查';
+$('stats').innerHTML=[
+ ['问题数',s.turns,'题 / '+s.cases+' 组'],['业务通过',s.passed,'/ '+s.total],['严格通过',s.strict,'/ '+s.total],
+ ['整段全对',s.whole,'/ '+s.conversations],['同问各遍全对',s.stable,'/ '+s.turns],['问数 P95',(s.query_p95_ms/1000).toFixed(2),'秒']
+].map(x=>'<div class="score"><span>'+x[0]+'</span><strong>'+x[1]+'</strong><em>'+x[2]+'</em></div>').join('');
+$('filter').innerHTML='<option value="">全部主题</option>'+s.per_topic.map(x=>'<option>'+h(x.topic)+'</option>').join('')+'<option value="problem">异常或未通过的题组</option>';
+$('rep').innerHTML=s.per_repeat.map((x,i)=>'<option value="'+i+'">第 '+(i+1)+' 遍</option>').join('');
+const table=(heads,rows,cls='')=>'<div class="border"><table class="'+cls+'"><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+function method(){
+ const checks=s.per_topic.map(x=>[h(x.topic),score(x.passed,x.total),score(x.strict,x.total)]);
+ $('method').innerHTML='<h2>这组成绩说明了什么？</h2><p>在同一版程序和数据库上，每段对话按顺序提问四轮，使用独立会话重跑 '+s.repeats+' 遍。'+s.cases+' 组题共 '+s.total+' 轮，其中 '+s.follow.total+' 轮是追问。题目与参考值预先冻结。开发期间可据试跑修复问题，这批成绩适合演示和回归。</p>'+
+ '<p><b>业务通过 '+pct(s.passed,s.total)+'</b>　核对机构、季度、口径、来源、数值与缺失状态。指定的图形、解释和拒答另有检查。<br><b>严格通过 '+pct(s.strict,s.total)+'</b>　还要求问数过程未记录异常或回退，发起的解读在线完成。</p>'+
+ table(['主题','业务通过','严格通过'],checks)+
+ '<p>问数耗时中位数 '+s.query_p50_ms+' 毫秒，P95 '+s.query_p95_ms+' 毫秒。问数和解读单独计时。'+s.analysis+' 次解读中，'+s.online+' 次在线完成，'+s.fallback+' 次回退到已核验事实。并发 '+s.workers+' 组，不含浏览器渲染。</p>'+
+ '<h3>逐轮异常</h3>'+(s.failed.length?'<ul>'+s.failed.map(x=>'<li><button class="jump-fail" data-dest="'+x.case+'-'+x.turn+'-'+x.rep+'">'+x.case+' 第 '+x.rep+' 遍第 '+x.turn+' 轮</button>　'+h(x.reason)+'</li>').join('')+'</ul>':'<p>本次没有记录到未通过或降级。</p>')+
+ '<p class="hint">应用 '+s.source.slice(0,12)+'　数据库 '+s.db.slice(0,12)+'　题库 '+s.frozen.slice(0,12)+'</p>';
+}
+method();
+function list(){
+ const query=$('search').value.trim().toLowerCase(),theme=$('filter').value;
+ visible=cases.filter((c,i)=>(!theme||c.topic===theme||theme==='problem'&&s.per_case[i].strict<s.per_case[i].total)&&[c.id,c.title,c.topic,c.check,...c.turns.map(t=>t.question)].join(' ').toLowerCase().includes(query));
+ $('count').textContent=score(visible.length,cases.length);
+ $('list').innerHTML=visible.map(c=>{const i=cases.indexOf(c),p=s.per_case[i];return '<button aria-pressed="'+(ci===i)+'" data-case="'+i+'" class="item '+(ci===i?'active':'')+'"><span>'+c.id+'</span>'+h(c.title)+(p.strict<p.total?'<i title="异常或回退">•</i>':'')+'</button>'}).join('')||'<p>未找到匹配项。</p>';
+ $('jump').innerHTML=visible.map(c=>'<option value="'+cases.indexOf(c)+'">'+c.id+'　'+h(c.title)+'</option>').join('')||'<option disabled>未找到匹配项</option>';
+ $('jump').value=ci;
+}
+function matrix(items){
+ const cols=Object.keys(data.kinds).filter(k=>items.some(x=>x.kind===k));
+ const valid=items.filter(x=>x.value!=null),max=Object.fromEntries(cols.map(k=>[k,Math.max(.001,...valid.filter(x=>x.kind===k).map(x=>Math.abs(Number(x.value))))]));
+ const pairs=[];
+ for(const p of Object.keys(data.plans))for(const c of Object.keys(data.categories)){
+   let itemsAt=items.filter(x=>x.plan===p&&x.category===c);
+   if(itemsAt.length)pairs.push([p,c,itemsAt]);
+ }
+ return '<div class="section"><div class="caption">收益率对照<small>'+valid.length+' 条有效，共 '+items.length+' 条</small></div><div class="border"><table class="matrix"><thead><tr><th>计划</th><th>组合类别</th>'+cols.map(k=>'<th class="num value">'+h(kind(k))+'</th>').join('')+'</tr></thead><tbody>'+
+ pairs.map(([p,c,arr])=>'<tr><td>'+data.plans[p]+'</td><td>'+data.categories[c]+'</td>'+cols.map(k=>{
+   const x=arr.find(t=>t.kind===k);
+   if(!x||x.value==null)return '<td class="missing">'+(x?h(status(x.status)):'—')+'</td>';
+   let w=100*Math.abs(Number(x.value))/max[k];
+   return '<td><div class="track" title="同类排名 '+x.rank+'/'+x.valid_count+'"><div class="scale '+(k==='YTD'?'':'roll')+'"><i style="width:'+w+'%"></i></div><b>'+h(value(x.value,'%'))+'</b></div></td>'
+ }).join('')+'</tr>').join('')+'</tbody></table></div><p class="hint">条长在同一列内按绝对值缩放。不同收益期间分开比较，缺失项不按零计算。</p></div>'
+}
+function detail(groups){
+ const out=[];
+ for(const g of groups){
+   const metric=g.key.split('/')[0],keys=metric==='overview'?['enterprise_count','employee_wan','accumulated_yi','operating_assets_yi']:[metric];
+   for(const row of g.rows){
+     const src=g.sources.find(s=>s.record_id===row.record_id)||{};
+     const loc=[src.report_id,src.page?'第'+src.page+'页':'',src.table_no?'表'+src.table_no:''].filter(Boolean).join(' ');
+     for(const k of keys){
+       const f=field(k),v=row[k]==null?status(row.return_pct_status):value(row[k],f[1]);
+       out.push([h(row.report_q),h(row.name||'全国'),h(metric==='overview'?f[0]:namekey(g.key)),h(v),row.rank?h(row.rank+'/'+row.valid_count):'—',h(loc||'未定位')])
+     }
+   }
+ }
+ return out.length?table(['季度','对象','指标口径','数值','排名','公开报告'],out):'';
+}
+async function copyText(t){
+ try{await navigator.clipboard.writeText(t);message('已复制本轮问题');return}catch{}
+ const e=document.createElement('textarea');e.value=t;e.style.cssText='position:fixed;opacity:0;top:0';document.body.appendChild(e);e.select();
+ let ok=false;try{ok=document.execCommand('copy')}catch{}e.remove();
+ if(!ok){let x=document.createRange();x.selectNodeContents($('voice'));window.getSelection().removeAllRanges();window.getSelection().addRange(x)}
+ message(ok?'已复制本轮问题':'已选中问题，请按 Ctrl+C 复制')
+}
+function show(scroll=false){
+ const c=cases[ci],t=c.turns[ti],r=t.runs[ri],p=s.per_case[ci];
+ const steps=c.turns.map((q,i)=>'<button class="step '+(i===ti?'current':'')+'" data-turn="'+i+'" aria-pressed="'+(i===ti)+'" title="'+h(q.question)+'">第 '+(i+1)+' 轮</button>');
+ $('case').innerHTML='<div class="fluid"><span class="topic">'+c.id+'　'+h(c.topic)+'</span><small>本组业务通过 '+score(p.passed,p.total)+'</small></div><h2 class="case">'+h(c.title)+'</h2><p class="guide">'+h(c.check)+'</p>';
+ $('steps').innerHTML=steps.join('<span class="sep" aria-hidden="true">›</span>');$('rep').value=ri;
+ let upper=ti?'<div class="prev">上一问　'+h(c.turns[ti-1].question)+'</div>':'';
+ let showMatrix=r.overview.length&&new Set(r.overview.map(x=>x.manager_id+x.report_q)).size===1;
+ let issue=r.explanation?'<p class="flag '+(r.passed?'warning':'error')+'">'+h(r.explanation)+'</p>':'';
+ let answer='<div class="answer reply">'+h(r.answer||'本轮无文字答复。')+'</div>';
+ let chart=showMatrix?matrix(r.overview):'';
+ let extra=r.claims.length?'<details><summary>AI 解读　'+r.claims.length+' 条</summary><ul>'+r.claims.map(cl=>'<li>'+h(cl.text)+'</li>').join('')+'</ul></details>':'';
+ let proof=r.groups.length?'<details><summary>明细与来源　'+r.groups.reduce((n,g)=>n+g.rows.length,0)+' 条记录</summary>'+detail(r.groups)+'<p class="hint">规模类按管理规模排名，收益类按同类有效样本排名。报告编号可回到系统核对原表。</p></details>':'';
+ $('body').innerHTML=upper+'<div class="fluid"><h3 id="voice">'+h(t.question)+'</h3><button id="copy">复制问题</button></div>'+
+ '<div class="subtle"><span class="badge '+(r.strict?'':r.passed?'warning':'error')+'">'+mark(r)+'</span>　问数 '+(r.query_ms/1000).toFixed(2)+' 秒'+(r.insight_ms==null?'':'　解读 '+(r.insight_ms/1000).toFixed(2)+' 秒')+'</div>'+
+ issue+chart+(showMatrix?'<details open><summary>系统原答</summary>'+answer+'</details>':answer)+extra+proof;
+ $('copy').onclick=()=>copyText(t.question);
+ $('previous').disabled=ti===0;
+ $('next').textContent=ti===c.turns.length-1?'下一组 →':'下一轮 →';
+ $('next').disabled=ti===c.turns.length-1&&visible.length<=1;
+ list();
+ try{history.replaceState(null,'','#'+c.id+'-'+(ti+1)+'-'+(ri+1))}catch{}
+ if(scroll&&$('paper').getBoundingClientRect().top<0)$('paper').scrollIntoView();
+}
+function openCase(i){
+ if(i<0||i>=cases.length)return;
+ ci=i;ti=0;ri=0;show(true)
+}
+function filter(){
+ list();
+ if(visible.length&&!visible.includes(cases[ci]))openCase(cases.indexOf(visible[0]));
+ if(!visible.length)$('jump').selectedIndex=0
+}
+function fromHash(hash){
+ const match=/^#?(Q\d\d)(?:-(\d+)-(\d+))?$/.exec(hash);
+ if(match){
+   let i=cases.findIndex(c=>c.id===match[1]);if(i<0)return;
+   ci=i;ti=Math.min(cases[ci].turns.length-1,Math.max(0,Number(match[2]||1)-1));ri=Math.min(s.repeats-1,Math.max(0,Number(match[3]||1)-1))
+ }
+}
+$('filter').onchange=filter;$('search').oninput=filter;$('jump').onchange=e=>openCase(Number(e.target.value));
+$('list').onclick=e=>{const b=e.target.closest('[data-case]');if(b)openCase(Number(b.dataset.case))};
+$('steps').onclick=e=>{const b=e.target.closest('[data-turn]');if(b){ti=Number(b.dataset.turn);show(true)}};
+$('rep').onchange=e=>{ri=Number(e.target.value);show(true)};
+$('metrics').onclick=()=>{$('method').hidden=!$('method').hidden;$('metrics').setAttribute('aria-expanded',String(!$('method').hidden))};
+$('method').onclick=e=>{if(e.target.dataset.dest){$('filter').value='';$('search').value='';fromHash(e.target.dataset.dest);$('metrics').click();show(true)}};
+$('previous').onclick=()=>{if(ti>0){ti--;show(true)}};
+$('next').onclick=()=>{if(ti<cases[ci].turns.length-1){ti++;show(true)}else if(visible.length)openCase(cases.indexOf(visible[(visible.indexOf(cases[ci])+1)%visible.length]))};
+window.addEventListener('hashchange',()=>{fromHash(location.hash);show()});
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;
+ if(e.key==='ArrowRight'&&ti<cases[ci].turns.length-1){e.preventDefault();ti++;show(true)}
+ if(e.key==='ArrowLeft'&&ti){e.preventDefault();ti--;show(true)}
+});
+fromHash(location.hash);show();
+</script>
+</body></html>

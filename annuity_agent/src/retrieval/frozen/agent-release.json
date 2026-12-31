@@ -1,0 +1,27 @@
+{
+  "files": {
+    "build_corpus.py": "9b2ec08afcbd3945f2b592427dde0ee9bc77e081f7620e3c16460da2b27ab0bf",
+    "clients.py": "94d887ae9e6a894931563502c98537710be04ff97bf5a98d0bc434c2d9ab1820",
+    "index.py": "70cee3442650b7ba603afe178c367d5f77ec5045a461e8997c771582d6981c3a",
+    "normalize.py": "cd02933efdac67b1fa4ebf26fbab8f7bed7596e99e3234db9dfe9979efea0d9f",
+    "retrieve.py": "aeed1492bd38f6d754fc5fd4a9736db0a59a14fffc65de34a23bc1e130ab8390",
+    "resolve.py": "4d9d82868341cf19bc9f271285c308c8f452b794ca0e041c58e7e8d9f68c8068",
+    "adapter.py": "20bd38d7c1a1bcb1f452ad969297e47d24826f669fd7125c33a90836598b5d99",
+    "bridge.py": "f391da4254a75d3af249007c988a95d6e28d6b808fa72aff4e314bc7dfc44884",
+    "evaluate.py": "ee294fd9a9bef3a0e25b3df04e720de195d54434d73417202dafd858629f58a9",
+    "experiment.py": "0cd8904e60cb010bc46923e6640803b0bbff2ac7d90fbaab00448c281660e518",
+    "benchmark.py": "a5df143da598dbced6a7e7c993d46d3d969e575624d9238e0a3dab4511c15bde"
+  },
+  "labels": {
+    "dev": "492d768effb2a2f49c7ac7ed610e2e4d19a3255f2d1b54f49480879feace2f6e",
+    "sealed": "bec14e2a6cbe0e563e38fb3637cf232b4f6327ba4826afe7d403caa5d741c3be",
+    "90": "fbcbee45deae090fa85ccce14c417c3911e731a281bd15903544f4e19be07130",
+    "upstream": "9b42ec523576ca00e3ffc7cc8274dc9341573c6d4324910e145d681fc407ee10",
+    "live29": "ec0801e15fbb81d42e89306d037c5a66d10f8079e8d4a173b04cfcfc610dbd53",
+    "offline29": "1f169a8466b5f0ffe866cd4177ab154d8add1d976437a9ca271e6f8340f7398f"
+  },
+  "index": "620c64effc1ded144da02a6da0dc1ec1d3a471baeaa997c985442105d013332c",
+  "rerank_families": [],
+  "sql_rerank": false,
+  "pool": 10
+}

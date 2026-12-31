@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>企业年金 · 行业问数</title><link rel="stylesheet" href="/assets/styles.css"></head>
+<body><header><div class="wrap head">
+<div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#174d4c"/><path d="M7 23v-6h4v6zm7 0V12h4v11zm7 0V7h4v16z" fill="#f0d7a3"/></svg>企业年金<span>行业问数</span></div>
+<div class="status"><i></i><span id="mode">连接中</span></div><button id="reset">＋ 新对话</button></div></header>
+<main class="wrap">
+<section class="intro"><div><div class="eyebrow">企业年金行业数据库</div><h1>比较投管人的规模与业绩</h1></div><div id="range"></div></section>
+<form id="ask"><label for="question">输入问题</label><textarea id="question" rows="2" maxlength="360" placeholder="例如，招商和华夏 2025Q3 的管理规模和单一固收当年累计收益率各差多少？" required></textarea>
+<div class="formfoot"><span>可连续追问，也可回到指定轮次 · Enter 发送</span><button id="submit">查询　↗</button></div></form>
+<div class="examples" id="examples"></div>
+<details id="roster"><summary>查看投管人名册</summary><div id="names"></div></details>
+<details id="filter"><summary>按条件查询</summary><form id="filters">
+<label>主题<select id="topic"><option value="performance">投资业绩</option><option value="scale">管理规模</option><option value="overview">全国积累基金</option></select></label>
+<label>报告季<select id="season"></select></label><label>投管人<select id="manager"></select></label>
+<label>计划<select id="plan"></select></label><label>组合<select id="cat"></select></label><label>收益期间<select id="kind"></select></label>
+<button>应用筛选</button></form></details>
+<div id="feedback" role="status" aria-live="polite"></div>
+<section id="result" hidden>
+<div class="resulthead"><div class="eyebrow">查询结果</div><div id="count"></div></div>
+<h2 id="asked"></h2><div id="steps"></div><div id="answer"></div><div id="warnings"></div><div id="options"></div>
+<div id="groupnav"></div><div id="facts"><div class="switches"><button id="graph">图表</button><button id="table">数据表</button></div><div id="chart"></div><div id="grid"></div>
+<details id="proof"><summary id="sourcecount"></summary><div id="method"></div><div id="sources"></div></details></div>
+</section><details id="historybox" hidden><summary>本次对话</summary><div id="history"></div></details>
+<section id="welcome"><div class="eyebrow">支持的分析</div><div class="tiles"><article><b>全国概况</b><p>跟踪积累基金、企业数和职工数的季度变化。</p></article><article><b>管理规模</b><p>查看机构规模、市场份额、环比与行业集中度。</p></article><article><b>投资业绩</b><p>比较同类组合的收益与排名，回查原始披露。</p></article></div></section>
+</main><script src="/assets/app.js" defer></script></body></html>

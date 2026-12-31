@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>企业年金问数 · 真实问答与复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f5;color:#1f3538;font:15px/1.8 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{margin:auto;max-width:1080px;padding:36px 32px 90px}header{display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid #b5c7c4;padding:0 0 17px;color:#456661;font-size:13px;letter-spacing:1px}
+h1,h2,h3,p{margin:0}h1{font-size:34px;font-weight:600;margin:25px 0 6px;letter-spacing:-1px}h2{font-size:21px}h3{font-size:17px;margin:6px 0 12px}small,.muted,footer{color:#526968;font-size:13px}#overview{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 12px;gap:20px}#overview div{border-top:2px solid #306662;padding:11px 0}#overview strong{display:block;font:600 32px/1.45 Georgia;color:#1a514e}summary{cursor:pointer;color:#285d5a;font-weight:600}details{margin:10px 0}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0 12px}
+select,input,button{border:1px solid #bdcfcc;border-radius:6px;background:white;font:inherit;padding:7px 12px;color:inherit;max-width:100%}
+input{flex:1;min-width:180px}button{cursor:pointer}button:hover,button.on{color:white;background:#1e5755}article{margin:17px 0;border:1px solid #d8e2e0;border-radius:12px;background:white;padding:20px 26px}article>summary{list-style:none;display:flex;align-items:center;gap:14px}article>summary:after{content:'＋';margin-left:auto}article>summary::marker{display:none}article:has(>.body)>summary:after{content:'−'}
+.code{color:#5b7775;letter-spacing:.6px;font:600 14px Georgia}.status{color:#32645e;font-weight:500;font-size:13px}.bad{color:#9a4125}section{padding-top:18px;margin:16px 0;border-top:1px solid #e0e7e6}section p{white-space:pre-line;overflow-wrap:anywhere}.ai{border-left:3px solid #55928b;padding:14px 17px 14px 19px;margin:18px 0;background:#f1f6f4}.ai b{color:#1b5755}.ai p{margin:5px 0}.route{margin:12px 0;font-size:13px;color:#4e6b68}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 Consolas,monospace;background:#f4f6f5;padding:12px;color:#304346}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;white-space:nowrap;padding:6px 10px;border-bottom:1px solid #dce6e4}th{background:#e8efed}.nav{border-top:1px solid #cbd7d5;margin-top:24px}footer{margin-top:30px}
+@media(max-width:650px){main{padding:15px}h1{font-size:25px}h2{font-size:17px}#overview{gap:10px}#overview strong{font-size:23px}article{padding:14px}article>summary{gap:7px}header{font-size:11px}select{width:100%}}
+</style>
+<main><header><span>企业年金行业数据分析　/　测试记录</span><span>2021Q4 — 2026Q3</span></header>
+<h1>真实问答与数据复核</h1><p class="muted">每轮保留系统原答、AI 解读和引用。可展开检查规划建议、查询批次、独立复算值与原表位置。</p>
+<div id="overview"></div><p id="note" class="muted"></p>
+<details><summary>查看各测试集结果与判分方法</summary><div class="scroll" id="scores"></div><p class="muted">一段会话所有轮次都通过才计入通过数。以正式库独立读取的机构、时间、金额、排名、收益、差值和来源核验业务结果。需要解读的场景若最终仍降级，计为未通过。首次失败可按网页规则手动重试一次，均在对应问答标出。历史题使用原有判分规则，开发与保留题是同一脚本生成的不同实例，复测沿用同一组题。</p></details>
+<div class="nav"><nav><select id="set" aria-label="测试集"></select><input id="search" placeholder="搜索问题、机构或原答"><button id="failed">仅未通过</button><button id="open">全部展开</button></nav></div>
+<div id="count" class="muted"></div><div id="list"></div>
+<footer>数据取自人社部及投管人公开披露。系统通过 deepseek-v4-flash 规划和解读，程序按业务口径核验。页面内嵌本次运行结果，打开时不会请求模型。</footer></main>
+<script>
+const data=/*DATA*/null;
+const $=id=>document.getElementById(id);
+function el(p,k,v,c){let n=document.createElement(k);if(c)n.className=c;if(v!=null)n.textContent=v;p.appendChild(n);return n}
+const st=data.stats,full=st.联网全量,demo=st.演示问答;
+for(let [label,value] of [['重点演示 · 会话',demo.passed+' / '+demo.total],['联网全量 · 会话',full.passed+' / '+full.total],['历史回归 · 问题',st.历史回归.passed+' / '+st.历史回归.total]]){
+ let b=el($('overview'),'div');el(b,'small',label);el(b,'strong',value)
+}
+$('note').textContent='联网全量共 '+full.turns+' 轮，'+full.ai+' 轮触发解读，首次通过 '+full.first+' 轮，重试 '+full.retried+' 轮，最终通过 '+full.ready+' 轮。重点演示单列。'
+function table(p,h,rows){let t=el(el(p,'div',null,'scroll'),'table'),a=el(t,'tr');for(let k of h)el(a,'th',k);for(let row of rows){let a=el(t,'tr');for(let x of row)el(a,'td',x??'—')}}
+table($('scores'),['测试集','通过 / 会话','轮次','首次解读通过','最终解读通过','首屏中位数','首屏 P95'],Object.entries(st).map(([k,v])=>[k,v.passed+' / '+v.total,v.turns,v.first,v.ready,v.median_ms?v.median_ms+' ms':'—',v.p95_ms?v.p95_ms+' ms':'—']))
+for(let k in data.sets){let op=el($('set'),'option',k+(['首轮开发','调整前全量','重试调整前'].includes(k)?' · 失败复盘':''));op.value=k}
+let only=false,all=false;
+function content(p,r){
+ let wrap=el(p,'div',null,'body');
+ r.turns.forEach((t,i)=>{
+ let s=el(wrap,'section');el(s,'small','第 '+(i+1)+' 轮　·　'+({ok:'查询成功',no_data:'无有效数据',reset:'会话清空',unavailable:'数据不可用',need_clarification:'等待补充',denied:'拒绝越权',unsupported:'不支持'}[t.status]||t.status));el(s,'h3',t.q)
+ el(s,'p',t.a);if(t.issues.length)el(s,'p','核验未通过　'+t.issues.join(' / '),'bad')
+ for(const w of t.warnings)el(s,'p',w,'muted');
+ if(t.ai){let a=el(s,'div',null,'ai');el(a,'b',(t.ai==='ready'?'AI 解读':'解读未通过，保留本地摘要')+(t.attempt===2?'　·　已重试一次':''));for(let c of t.claims){let line=el(a,'p',c.text);el(line,'small','　'+c.evidence.join(' / '))}for(let l of t.limits)el(a,'div',l,'muted')}
+ const reason=x=>({ReadTimeout:'接口读取超时',ValueError:'返回内容未通过校验',TimeoutError:'调用超时'}[x]||x)
+ if(t.initial)el(s,'div','首次解读未通过 · '+reason(t.initial)+(t.stats.failure?'　｜　重试未通过 · '+reason(t.stats.failure):'　｜　重试已通过'),'muted')
+ let tr=t.trace;
+ if(tr.attempted)el(s,'div',tr.override==='implicit_denominator'?'模型建议直接查询。系统检测到隐含分母，补查指标定义。':tr.override==='unresolved_term'?'指标含义需要核实，系统补查指标定义。':['retrieve','knowledge'].includes(tr.proposal?.route)?'模型主动请求检索，服务端执行检索工具。':'系统调用检索工具。','muted')
+ el(s,'div',[tr.owner==='model'?'模型参与规划':'本地判断',tr.attempted?'检索工具 → '+(tr.selected||'未确认'):'未调用语义检索',tr.reused?.length?'复用快照':null,tr.main_queries!=null?tr.main_queries+' 次主查':null,tr.sql_overlap?'SQL 执行有重叠':null,t.first?'首屏 '+t.first+' ms':null,t.elapsed?'全程 '+t.elapsed+' ms':null].filter(Boolean).join('　·　'),'route')
+ if(t.sources.length){let d=el(s,'details');el(d,'summary','原始披露字段　'+t.sources.length+' 项');table(d,['记录','报告','原始字段','原值','单位','页 / 表 / 行 / 列'],t.sources.map(x=>[x.record_id,x.report_id,x.field_name,x.raw_text,x.unit_raw,[x.page,x.table_no,x.row_no,x.col_no].map(y=>y??'—').join(' / ')]))}
+ let d=el(s,'details');el(d,'summary','规划、工具调用和复算明细');el(d,'pre',JSON.stringify({规划与执行:tr,独立复算:t.oracle,解读调用:t.stats},null,2))
+ })
+}
+function show(){
+ let group=data.sets[$('set').value],q=$('search').value.trim().toLowerCase(),list=$('list');list.replaceChildren();
+ const hits=group.filter(r=>(!only||!r.ok)&&[r.id,r.label,...r.turns.flatMap(t=>[t.q,t.a,...t.claims.map(c=>c.text)])].join(' ').toLowerCase().includes(q))
+ $('count').textContent='显示 '+hits.length+' 组，共 '+hits.reduce((n,r)=>n+r.turns.length,0)+' 轮。点击标题查看对话。'
+ hits.forEach((r,i)=>{
+ let a=el(list,'article'),h=el(a,'summary');h.tabIndex=0;h.setAttribute('role','button');
+ el(h,'span',r.id,'code');el(h,'h2',r.label);el(h,'span',r.ok?'通过':'待复核',r.ok?'status':'bad')
+ const toggle=()=>{let b=a.querySelector('.body');if(b)b.remove();else content(a,r);h.setAttribute('aria-expanded',String(!b))}
+ h.onclick=toggle;h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}};
+ if(all||i===0)toggle()
+ })
+}
+$('failed').onclick=()=>{only=!only;$('failed').classList.toggle('on',only);show()}
+$('open').onclick=()=>{all=!all;$('open').textContent=all?'折叠其余':'全部展开';show()}
+$('set').onchange=show;$('search').oninput=show;show()
+</script></html>

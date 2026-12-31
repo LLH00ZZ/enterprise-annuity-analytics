@@ -1,0 +1,8 @@
+{
+  "model": "deepseek-v4-flash",
+  "scope": "06-数据分析",
+  "tag": "run1",
+  "selection": "pilot",
+  "data_sha256": "1f1c43c78a96d877a99995c616914f385856a222bbd854b95377cff449637bec",
+  "use_verified_inputs": true
+}

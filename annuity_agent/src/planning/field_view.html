@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>问数系统 · 多轮对话重复测试</title>
+<style>*{box-sizing:border-box}body{margin:auto;padding:34px 5%;max-width:1460px;background:#f6f6f2;color:#172f39;font:15px/1.7 "Microsoft Yahei",sans-serif}header{border-top:4px solid #205659;padding:16px 0 8px}h1{font-size:clamp(23px,3vw,36px);margin:12px 0 2px;letter-spacing:1px}h2{font-size:22px;margin:28px 0 10px}small,p{font-size:14px;color:#566b73}small{display:block}p{margin:5px 0 15px}b{font-weight:600}strong{font-size:clamp(14px,1.42vw,22px);display:block;color:#165b57}#cards,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}#cards{grid-template-columns:repeat(2,1fr)}#cards div,article{background:white;border:1px solid #d8dfdf;border-radius:9px;padding:15px}details{margin:9px 0}summary{cursor:pointer;font-weight:600}article{padding:4px 16px;margin:10px 0}section{border-top:1px solid #cedada;padding-bottom:14px}h3{font-size:17px;margin-bottom:4px}.grid>div{padding:12px;background:#f2f6f5;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}.grid>div.bad{background:#fbf1e8}em{font-style:normal;color:#1b6a62}.bad em,.warn{color:#994527}pre{font:12px/1.5 monospace;white-space:pre-wrap}input,select{padding:10px;border:1px solid #abc2c4;border-radius:6px;background:#fff;color:inherit;font:inherit}input{flex:1;min-width:0}.bar{display:flex;gap:10px;margin-bottom:8px}table{width:100%;white-space:nowrap;border-collapse:collapse;background:white}td{border-bottom:1px solid #d9e1e2;text-align:right;padding:5px 15px}tr:first-child{background:#22454b;color:white}td:first-child{text-align:left}.scroll{overflow:auto}a{color:#175d5a}@media(max-width:850px){#cards{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.bar{display:grid}body{padding:20px 4%}strong{font-size:18px}#cards{grid-template-columns:1fr}article{padding:4px 8px}#cards div{padding:9px}}</style>
+<header>企业年金行业数据分析　 /　 2.12　意图理解与任务规划<h1>换一批问法，连续追问四到五轮</h1>
+<p><span id="intro">24 组对话，共 102 条新问句。每个版本独立执行三遍</span>，每次从空会话起步，同组按原顺序问到底。所有数值与业务库独立计算的预期比对。</p></header>
+<div id="cards"></div>
+<p><span id="desc">依次为原版本、首轮优化及最终回归。18 组用于开发，另有 6 组在首轮优化后才查看结果，之后用于修正。</span>回答一致可能是持续答错，三次全对才表示稳定通过。</p>
+<details><summary>展开分组成绩与评分说明</summary><div class="scroll"><table id="breakdown"></table></div><p>检查机构及顺序、季度、字段、收益口径、原记录、值、双机构差额和单位。负例要求不查库且返回澄清、不支持或未披露。若返回全国概况而未选中指定字段，按严格口径计为未通过。结果一致按状态、查询结果和差额计算，不计文字措辞。整组要求全部轮次通过。耗时包含规划和问数，独立的 AI 解读未计入。</p></details>
+<h2>逐轮查看原问和原答</h2><p><a href="unseen.html" id="other">查看另 8 组独立盲测 →</a></p>
+<div class="bar"><input id="q" placeholder="搜索编号、机构或问句"><select id="split"><option value="">全部分组</option><option value="dev">开发组</option><option value="reserve">预留组</option></select>
+<select id="filter"><option value="">全部对话</option><option value="bad">优化后仍有失败</option><option value="mixed">优化后时对时错</option><option value="unstable">优化后结果不一致</option><option value="fixed">优化后整组稳定通过且有改善</option><option value="new">新增失误</option></select></div><small id="count"></small><div id="list"></div>
+<script>
+const data=%%DATA%%, $=x=>document.getElementById(x)
+function el(p,n,t,c){let e=document.createElement(n);if(t!=null)e.textContent=t;if(c)e.className=c;p.append(e);return e}
+let all=data.scores['全部'],last=all.length-1
+if(data.cold){
+$('intro').textContent='8 组独立盲测，共 32 条新问句。最终版本独立执行三遍'
+$('desc').textContent='本页仅展示最终版本，问题和预期提前固定，本轮未用其测试结果调整参数。'
+$('other').textContent='返回 24 组版本对比 →'
+$('other').href='index.html'
+$('split').remove(2);$('split').remove(1)
+$('filter').remove(5);$('filter').remove(4)
+}
+
+for(let [a,b,c] of [['逐轮通过率','passed','n'],['三次全部答对','all_pass','per'],['完整对话三次全对','groups_ok','groups'],['三次业务结果一致','agree','per']]){
+let d=el($('cards'),'div',a);el(d,'strong',all.map(x=>b==='passed'?(100*x[b]/x[c]).toFixed(1)+'%':x[b]+'/'+x[c]).join(' → '));el(d,'small',all.map(x=>b==='passed'?x[b]+' / '+x[c]: (100*x[b]/x[c]).toFixed(1)+'%').join(' → '))}
+for(let cells of [['场景','逐轮通过','三次全对','时对时错','三次全错','结果一致','P95 毫秒'],...Object.entries(data.scores).map(([k,v])=>[k,...['passed','all_pass','mixed','all_fail','agree','p95'].map(f=>v.map(x=>x[f]+(f==='passed'?'/'+x.n:f==='p95'?'':'/'+x.per)).join(' → '))])]){
+let tr=el($('breakdown'),'tr');cells.forEach(x=>el(tr,'td',x))}
+function show(){let root=$('list'),n=0;root.replaceChildren()
+for(let c of data.cases){
+let ts=c.turns,failed=(t,i)=>t.rounds[i].filter(r=>r.errors.length).length,bad=i=>ts.some(t=>failed(t,i)),f=$('filter').value
+if(($('split').value&&c.split!==$('split').value)||![c.id,c.cat,...ts.map(t=>t.question)].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))continue
+if(f==='bad'&&!bad(last)||f==='mixed'&&!ts.some(t=>[1,2].includes(failed(t,last)))||f==='unstable'&&!ts.some(t=>!t.agree[last])||f==='fixed'&&(!bad(0)||bad(last))||f==='new'&&!ts.some(t=>!failed(t,0)&&failed(t,last)))continue
+let a=el(el(root,'article'),'details');a.open=n++===0;el(a,'summary',c.id+'　'+c.cat+' · '+(data.cold?'独立盲测':c.split==='dev'?'开发':'预留')+'　'+ts[0].question+'　'+(bad(last)?'仍有失误':bad(0)?'已改善':'稳定通过'),bad(last)?'warn':'')
+ts.forEach(t=>{let z=el(a,'section');el(z,'h3',t.id+'　'+t.question);el(z,'small','预期　'+(t.expect.length?t.expect.map(x=>[x.quarter,x.ids.join('、'),x.metric,...(x.basis||[]),x.values.join(' / '),x.delta!=null?'差额 '+x.delta+x.unit:''].join(' ')).join('　'):'停止查询，澄清或告知范围'))
+t.rounds.forEach((runs,j)=>{el(z,'p',(data.cold?'最终版独立盲测':['原版本','首轮优化','最终回归'][j])+'　通过 '+(3-failed(t,j))+'/3　'+(t.agree[j]?'结果一致':'结果有波动'));let g=el(z,'div',null,'grid');runs.forEach((r,i)=>{let box=el(g,'div',null,r.errors.length?'bad':'');el(box,'em','第 '+(i+1)+' 次　'+(r.errors.join('、')||'通过'));el(box,'div',r.answer);el(box,'small',r.ms+' ms · '+r.status);let d=el(box,'details');el(d,'summary','规划与查库记录');el(d,'pre',JSON.stringify([r.facts,r.filters],null,2))})})})}
+$('count').textContent='显示 '+n+' 组。点击对话标题展开。'}
+$('q').oninput=$('filter').onchange=$('split').onchange=show;show()</script></html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>企业年金 · 数据分析</title><link rel="stylesheet" href="/assets/styles.css"><script src="/assets/returns-viz.js" defer></script><script src="/assets/visual-controls.js" defer></script><script src="/assets/app.js" defer></script><link rel="stylesheet" href="/assets/workspace218.css"><script src="/assets/workspace218.js" defer></script></head>
+<body>
+<header><div class="wrap flex"><h1><svg viewBox="0 0 30 30" width="25" height="25" aria-hidden="true"><rect rx="6" width="30" height="30" fill="#216264"/><path d="M7 22V12h3v10zm6 0V7h3v15zm6 0V4h3v18z" fill="white"/></svg>企业年金<span>数据分析</span></h1><div class="tools"><button id="reset">新对话</button><button class="primary" id="export" disabled title="先完成一轮有效查询">生成分析 PPT</button></div></div></header>
+<main class="wrap">
+<div class="flex top"><span id="info">正在载入数据目录…</span><span id="deck" role="status"></span></div>
+<details id="library"><summary>会话与报告材料</summary>
+<p class="sub">默认临时会话，刷新后不保留。手动保存后可在同一浏览器恢复，保留 7 天。永久删除将同时清除相关材料。</p>
+<div class="tools"><button id="preserve">保存当前会话</button><button id="browse">我的会话</button><button id="pick">选择 PPT 材料</button></div>
+<div id="saved"></div><div id="choices218"></div></details>
+<details id="research"><summary>研究工具 · 季度异动、收益披露与同业组</summary>
+<div class="tools"><select aria-label="分析范围" id="lens"><option value="dilution">规模增长且份额下降</option><option value="rank">排名改善但增速落后行业</option><option value="fixed">固定研究组</option></select>
+<button id="study">按面板结束季及所选机构分析</button><button id="saveGroup">保存研究组</button><select id="groups218" aria-label="研究组"></select><button id="forgetGroup">删除研究组</button></div>
+<p class="sub">投管人、报告季和收益口径取自直接取数面板，未选机构时按全行业统计，收益期间默认当年累计。研究组仅保存在此浏览器。</p>
+<div id="inspector"></div></details>
+<section class="card composer">
+<nav id="modes"><button class="active" id="nl">自然语言问数</button><button id="structured">直接取数</button></nav>
+<form id="chat">
+<label class="sr" for="q">问题</label>
+<textarea rows="2" id="q" placeholder="输入问题，或接着上一轮追问…" maxlength="500" required></textarea>
+<div class="flex"><span class="sub" id="anchor">Enter 发送，Shift + Enter 换行</span><button class="primary" id="ask">发送问题　↑</button></div>
+</form>
+<form id="panel" hidden>
+<div class="grid"><label>分析主题<select id="topic"><option value="manager">投管人</option><option value="nation">全国概况</option><option value="industry">行业集中度与总量</option></select></label><label>起始季度<select id="start"></select></label><label>结束季度<select id="end"></select></label><label>展示方式<select id="view"><option value="auto">自动选择</option><option value="table">只看表格</option><option value="line">折线图</option><option value="bar">柱状图</option><option value="horizontal">横向条形图</option><option value="heat">热力图</option><option value="scatter">散点图</option><option value="dot">点图</option><option value="rankbar">排序点图</option><option value="slope">首尾对照图</option><option value="range">分布区间图</option><option value="facets">分面折线图</option><option value="card">数值卡</option></select></label></div>
+<div id="quick" class="tools"></div>
+<details id="limits218"><summary>数值筛选 · 单季规模、份额或组合数</summary>
+<p class="sub">多个条件须同时满足。切换到其他指标或多季前请清除筛选。</p>
+<div id="rules218"></div><button type="button" id="add218">增加条件</button> <button type="button" id="drop218">清除筛选</button></details>
+<details id="actors"><summary id="caption">机构</summary><div class="tools"><button type="button" id="all">全部投管人</button></div><div id="names" class="check"></div></details>
+<div class="flex"><strong>指标</strong><label id="money">金额显示 <select id="unit"><option value="assets_yi">亿元</option><option value="assets_wan">万元</option></select></label></div>
+<div id="metrics" class="check"></div>
+<div id="basis" class="grid"></div>
+<div class="flex"><span id="count" class="sub"></span><button class="primary" id="plot">取数并画图</button></div>
+</form>
+</section>
+<div id="msg" role="status"></div>
+<section id="starter"><h2>可以这样问</h2><div id="examples"></div></section>
+<section id="answer" hidden><div class="flex"><h2 id="title"></h2><select id="history" aria-label="查看历史轮次"></select></div>
+<div class="card"><div class="tools" id="resume"></div><div class="sub" id="scope"></div><div id="summary"></div><div id="warnings"></div><div id="options" class="tools"></div><div id="analysis"></div></div>
+<section class="card" id="body" hidden><div class="flex"><nav id="tabs"></nav><select id="group" aria-label="查看指标"></select></div><div id="content"></div></section>
+</section>
+</main>
+</body></html>

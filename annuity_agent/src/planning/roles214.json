@@ -1,0 +1,32 @@
+{
+  "version": "r1",
+  "roles": {
+    "plan": {
+      "model": "deepseek-v4-flash",
+      "enabled": true,
+      "timeout": 6,
+      "alternate": "deepseek-v4-pro",
+      "fallback": "clarify"
+    },
+    "analysis": {
+      "model": "deepseek-v4-flash",
+      "enabled": true,
+      "timeout": 7,
+      "fallback": "facts"
+    },
+    "chart": {
+      "model": "kimi-k2.5",
+      "enabled": true,
+      "timeout": 3,
+      "alternate": "deepseek-v4-pro",
+      "fallback": "shape"
+    },
+    "deck": {
+      "model": "glm-5.1",
+      "enabled": true,
+      "timeout": 8,
+      "alternate": "qwen3.6-plus",
+      "fallback": "chronological"
+    }
+  }
+}

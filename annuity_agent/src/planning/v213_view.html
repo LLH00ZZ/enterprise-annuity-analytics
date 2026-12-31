@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>企业年金问数 · 2.13 版本验收</title>
+<style>*{box-sizing:border-box}body{font:15px/1.7 "Microsoft Yahei",sans-serif;background:#f5f6f3;color:#213941;margin:0 auto;max-width:1440px;padding:36px 5%}h1{line-height:1.25;margin:22px 0 10px;font-size:clamp(24px,3vw,34px)}header{border-top:4px solid #2e5d59;padding-top:20px}small,p{color:#526469}a{color:#295e60}summary,select{cursor:pointer}summary{font-weight:600;padding:10px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}.card,article,.run{padding:16px;background:#fff;border:1px solid #dae2df;border-radius:8px;min-width:0}strong{display:block;font-size:28px;color:#225751}article{padding:4px 14px;margin:12px 0}section{border-top:1px solid #d6e0dc;padding-bottom:14px}.run{background:#f6f9f7;white-space:pre-wrap;overflow-wrap:anywhere}.miss{background:#fcf5eb;border-color:#ebd6be}.warn{color:#934d28}pre{font:12px/1.55 Consolas,monospace;white-space:pre-wrap}.scroll{overflow:auto}table{background:white;border-collapse:collapse;white-space:nowrap;width:100%}td{padding:7px 14px;text-align:right;border-bottom:1px solid #e7ebe8;font-variant-numeric:tabular-nums}td:first-child{text-align:left}tr:first-child{background:#25464a;color:white}.bar{display:flex;gap:10px;margin:20px 0 6px}select,input{font:inherit;color:inherit;border-radius:5px;padding:8px;border:1px solid #b7c8c5;background:white}input{flex:1}h3{margin:12px 0 5px}h2{margin-top:28px;font-size:21px}b{display:block}small{display:block}#notice{padding:10px 0 18px}@media(max-width:730px){.bar{display:grid}body{padding:20px 4%}article{padding:3px 9px}.run{padding:10px}}</style>
+<header>企业年金行业数据分析　 /　 2.13　统一规划与会话状态
+<h1>新问法下，能否把整段对话答对？</h1>
+<p>30 组新对话，每组连续四轮。旧版与新版交错运行三遍，分别使用全新会话。以下卡片仅统计新题，新版与旧版逐题记录可以切换查看。</p></header>
+<div class="grid" id="cards"></div><div id="notice"></div>
+<div class="scroll"><table id="tbl"></table></div>
+<details><summary>评分范围和阅读方法</summary><p>逐轮核对任务与顺序、机构、报告期、字段、收益三维、记录、来源覆盖、数值和双机构差额。负例要求停止主查，新题另核对预设拒答类型。统计不含 AI 解读质量。执行中前轮失败仍继续追问，后续可能受影响。结果一致按请求状态和业务数据计算，同样错误的三次答复也会一致。不同答案的措辞与展示不参与一致性评分。早期题仅跑一次，核心用例重复五次，不能把各集简单相加当成独立样本。</p>
+<a href="blind.json">独立新题及预期</a>　<a href="scores.json">完整统计</a>　<a href="web.json">网页与 AI 解读</a>　<a href="unit.log">单元测试</a></details>
+<h2>逐轮检查用户问句、实际回答和查询条件</h2>
+<div class="bar"><select id="suite" aria-label="测试集"></select><select id="filter" aria-label="筛选"><option value="">全部对话</option><option value="error">有未通过</option><option value="critical">错误却返回成功</option><option value="volatile">时对时错</option><option value="pass">整段全部正确</option></select><input id="q" placeholder="搜索编号、机构或问句"></div>
+<small id="count"></small><main id="list"></main>
+<script>
+const {scores,groups}=%%DATA%%;
+const $=x=>document.getElementById(x)
+function el(p,tag,text,style){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(style)e.className=style;p.append(e);return e}
+const names=['新题新版','新题旧版','主集','原独立','早期题','核心五遍'],ratio=(a,b)=>(a*100/b).toFixed(1)+'%', frac=(a,b)=>a+'/'+b;
+const u=scores['新题新版'],l=scores['新题旧版'];
+for(const [label,part,v,n] of [['逐轮通过','all','passed','n'],['多轮追问通过','follow','passed','n'],['整组三遍均正确','all','groups_ok','groups'],['同句三次均正确','all','all_pass','per']]){
+const x=u[part],y=l[part],c=el($('cards'),'div',label,'card');el(c,'strong',ratio(x[v],x[n]));el(c,'small','新版 '+frac(x[v],x[n])+'　旧版 '+frac(y[v],y[n]))}
+$('notice').textContent='新题新版有 '+u.all.bad_ok+' 次未通过却返回成功，另有 '+u.all.blocked+' 次失败未返回成功。点击对应对话查看首错和后续追问。'
+for(const k of names)el($('suite'),'option',k)
+for(const row of [['分组','逐轮通过','首问','追问','整段通过','每遍全对的组','结果一致','误报成功','P50 / P95 毫秒'],...names.map(k=>{const {all:a,first:b,follow:c}=scores[k];return [k,frac(a.passed,a.n),frac(b.passed,b.n),frac(c.passed,c.n),frac(a.dialog_ok,a.dialog_n),frac(a.groups_ok,a.groups),k==='早期题'?'—':frac(a.agree,a.per),a.bad_ok,a.p50+' / '+a.p95]})]){
+ const tr=el($('tbl'),'tr');row.forEach(v=>el(tr,'td',v))}
+function show(){
+const root=$('list'),query=$('q').value.trim().toLowerCase(),f=$('filter').value;root.replaceChildren();let n=0;
+for(const [k,rows] of Object.entries(groups[$('suite').value])){
+const turns=[...new Set(rows.map(x=>x.id))].map(id=>rows.filter(r=>r.id===id)),bad=r=>r.errors.length>0
+if(![k,rows[0].cat,...rows.map(r=>r.question)].join(' ').toLowerCase().includes(query))continue
+if(f==='error'&&!rows.some(bad)||f==='critical'&&!rows.some(r=>bad(r)&&r.status==='ok')||f==='pass'&&rows.some(bad)||f==='volatile'&&!turns.some(rr=>rr.some(bad)&&rr.some(r=>!bad(r))))continue
+const details=el(el(root,'article'),'details');details.open=n++===0;el(details,'summary',k+'　'+rows[0].cat+'　'+rows[0].question+'　 ·　'+(rows.length-rows.filter(bad).length)+'/'+rows.length,rows.some(bad)?'warn':'')
+for(const rs of turns){
+const r=rs[0],s=el(details,'section');el(s,'h3',r.id+'　'+r.question)
+el(s,'p','预期　'+(r.expected.map(x=>[x.quarter,x.ids.join('、'),x.metric,...(x.basis||[]),x.values.join(' / '),x.delta!=null?'差额 '+x.delta+x.unit:''].join(' ')).join('　')||'拒答或澄清，不执行主查询'))
+const g=el(s,'div',null,'grid')
+for(const v of rs){
+const box=el(g,'div',null,'run'+(bad(v)?' miss':''));el(box,'b','第 '+v.rep+' 遍　'+(v.errors.join('、')||'通过'),bad(v)?'warn':'');el(box,'div',v.answer)
+el(box,'small',v.ms+' ms　·　'+v.status+'　·　'+v.trace.main_queries+' 次主查')
+const d=el(box,'details');el(d,'summary','建议、校验、执行与提交');el(d,'pre',JSON.stringify({...v.trace,actual:v.filters},null,2))
+}}}
+$('count').textContent='共 '+n+' 组，点击对话标题展开。'}
+$('suite').onchange=$('filter').onchange=$('q').oninput=show;show()
+</script></html>

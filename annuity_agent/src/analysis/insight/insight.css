@@ -1,0 +1,14 @@
+#insight{margin:18px 0 22px;padding:16px 20px;background:#f3f7f5;border-left:3px solid #40736a;border-radius:3px 10px 10px 3px;overflow-wrap:anywhere}
+#insight .head32{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#174d4c}
+#insight .head32 strong{font-size:17px}
+#insight label,#insight .scope32,#insight .note32,#insight summary,#insight .sources32{font-size:13px;color:#526966}
+#insight input{vertical-align:middle;accent-color:#246759}
+#insight .scope32{margin:3px 0 11px}
+#insight .claim32{padding:9px 0;border-top:1px solid #dce6df}
+#insight summary{margin-top:3px;color:#24655e}
+#insight details{margin:0;padding:0;border:none}
+#insight p{margin:6px 0}
+#insight .sources32{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:5px;max-height:170px;overflow:auto}
+#insight a{color:#235953;text-underline-offset:3px;padding:3px 0}
+#insight .loading32{color:#42645d}
+@media(max-width:620px){#insight{padding:12px}#insight label{font-size:12px}}

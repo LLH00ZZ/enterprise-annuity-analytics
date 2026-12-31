@@ -1,0 +1,29 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>企业年金 · 多轮问数复测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f2;color:#172f3b;font:15px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1100px;margin:auto;padding:36px 24px}header{border-top:3px solid #234c54;padding-top:16px;letter-spacing:.1em;font-size:13px}h1{font-size:32px;line-height:1.35;margin:22px 0 14px}h2{font-size:21px;margin:18px 0 10px}small,.sub{color:#56696f;font-size:13px}.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.row>div{padding:14px;background:#fff;border-top:2px solid #477775;overflow-wrap:anywhere}.big{display:block;font:600 32px Georgia;color:#164e4a}.warn{color:#923825}.good{color:#1e6860}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px;border-bottom:1px solid #d7deda}summary{cursor:pointer;font-weight:600}details{padding:8px 0}article{background:white;margin-top:14px;border:1px solid #dde3df;padding:12px 18px;border-radius:9px}article .row>div{background:#f6f8f7;border:0;padding:12px}p{margin:7px 0;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}input,select{font:inherit;color:inherit;border:1px solid #97acaf;border-radius:5px;padding:7px;background:white;min-width:0;max-width:100%}input{flex:1;min-width:180px}.table{overflow:auto}a{color:#225c65}section{border-top:1px solid #e1e5e4;margin-top:8px}h3{font-size:16px}b{font-weight:600}@media(max-width:700px){main{padding:18px 12px}.row{grid-template-columns:1fr;gap:5px}h1{font-size:24px}article{padding:8px}input{flex-basis:100%}}
+</style><main><header>企业年金行业数据分析　 /　2.12　意图理解与任务规划</header>
+<h1>同一批问题，三次回答对照</h1>
+<p>52 组对话共 89 轮。每组独立开启会话，用真实模型和 SQLite 查询，逐轮对照预先锁定的机构顺序、季度、指标、记录和数值。</p>
+<div id="scores" class="row"></div>
+<p class="sub">预留 22 轮首次对照后已用于修正。最终复测反映同题回归。只评估问数接口，单独的 AI 解读见网页实测。通过标准包含需要追问或拒绝的负例。</p>
+<details><summary>按问题类型查看通过数及评分边界</summary><div class="table"><table id="table"></table></div><p>数值题检查行、原始记录引用、单位和差额。应拦截题只检查停止取数与状态，未逐句评价澄清文案。未独立评分自然语言措辞和图表。首次对照与最终复测均完整保留。</p></details>
+<h2>查看原问和系统原答</h2>
+<nav><input type="search" id="q" placeholder="搜索机构、原话或编号"><select id="sel"><option value="">全部分组</option><option value="dev">开发组</option><option value="hold">预留组</option></select><select id="filter"><option value="">全部会话</option><option value="bad">最终未通过</option><option value="fix">基线未通过</option><option value="reg">新增失败</option></select></nav>
+<div id="counts" class="sub"></div><div id="list"></div>
+<p><a href="questions.json">冻结题集</a>　<a href="web.json">网页实测</a>　<a href="judge.json">裁判对照</a>　<a href="scores.json">分类分数</a></p></main>
+<script>
+const data=/*RESULT*/null, labels=['基线','首轮对照','最终复测'], $=x=>document.getElementById(x);
+function add(p,tag,text,cls){let e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;p.append(e);return e}
+data.stats.全部.forEach((v,i)=>{let e=add($('scores'),'div',labels[i]);add(e,'b',v.passed+' / '+v.total,'big');add(e,'small','整组通过 '+v.passed_groups+' / '+v.groups+'　中位 '+v.median_ms+' ms')})
+for(let r of [['类型',...labels],...Object.entries(data.stats).map(([k,v])=>[k,...v.map(x=>x.passed+' / '+x.total)])]){let e=add($('table'),'tr');r.forEach(x=>add(e,'td',x))}
+function show(){let n=0,l=$('list');l.replaceChildren()
+for(let g of data.groups){
+let s=$('q').value.trim().toLowerCase(),f=$('filter').value,fail=i=>g.turns.some(t=>t.results[i].errors.length)
+if(($('sel').value&&g.split!==$('sel').value)||![g.id,g.cat,...g.turns.map(t=>t.question)].join(' ').toLowerCase().includes(s)||f==='bad'&&!fail(2)||f==='fix'&&!fail(0)||f==='reg'&&(!fail(2)||fail(0)))continue;
+let a=add(add(l,'article'),'details');a.open=n++===0
+add(a,'summary',g.id+'　'+g.cat+'　·　'+(g.split==='dev'?'开发':'预留')+'　'+g.turns.at(-1).question+'　'+(fail(2)?'待复核':fail(0)?'已修正':'通过'),fail(2)?'warn':'good')
+g.turns.forEach((t,i)=>{let z=add(a,'section');add(z,'h3',(i+1)+'　'+t.question);add(z,'p',t.expect.length?'预期　'+t.expect.map(x=>[x.quarter,x.ids.join('、'),x.metric,x.values.join(' / '),x.delta!=null?'差额 '+x.delta+' '+x.unit:''].join(' ')).join('　'):'预期　澄清或拒绝，不得查询。','sub')
+let row=add(z,'div',null,'row');t.results.forEach((r,j)=>{let e=add(row,'div');add(e,'b',labels[j]+'　'+(r.errors.join('、')||'通过'),r.errors.length?'warn':'good');add(e,'p',r.answer);add(e,'small',r.ms+' ms　·　'+r.detail.main_queries+' 次主查');let d=add(e,'details');add(d,'summary','决策与执行记录');add(d,'pre',JSON.stringify({filters:r.plans,...r.detail},null,2))})})}
+$('counts').textContent='显示 '+n+' 组对话，点击标题展开。'}
+$('q').oninput=show;$('sel').onchange=show;$('filter').onchange=show;show()
+</script></html>

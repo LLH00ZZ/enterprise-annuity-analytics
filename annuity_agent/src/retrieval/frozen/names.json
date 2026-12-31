@@ -1,0 +1,181 @@
+{
+  "previous": "6937be51ec2c3b1c2565",
+  "version": "410d77dd23320e6f875a",
+  "files": {
+    "src/cleaning/clean24.py": {
+      "path": "src/cleaning/clean.py",
+      "before": "3fc0d48864715b5669a14c4051808db24bd1ce0d059b135fc9a34641cb496975",
+      "after": "5989ee8e1d70419cae8249c571e9c5434b959a15ee58e12fec958d86a0c529d3"
+    },
+    "src/cleaning/extract25.py": {
+      "path": "src/cleaning/extract.py",
+      "before": "e2c895307f658d4c4656c6aea3b36e9e8b850ca4cbf87865bf922168e7c12624",
+      "after": "7164064e837aaa4edd1af8e8244a205c89cf48582b611faf09e30f0d8e1b700a"
+    },
+    "src/cleaning/mapping25.py": {
+      "path": "src/cleaning/mapping.py",
+      "before": "0b6854bdde9a47f392ce8cfb03c5680c0132b35d135881d3375a0f46897a62bc",
+      "after": "0b6854bdde9a47f392ce8cfb03c5680c0132b35d135881d3375a0f46897a62bc"
+    },
+    "src/cleaning/normalize25.py": {
+      "path": "src/cleaning/normalize_data.py",
+      "before": "7b0fbfb27864a9018bcaa1dd4ba08bb8296af943c426b6496f1f2f00a5cd0c46",
+      "after": "cdf68baf39f79c72ab7ffded9afbf8abb6eacfa7c68fbc42ffb7a8d9acd76e2f"
+    },
+    "src/cleaning/scan25.py": {
+      "path": "src/cleaning/scan.py",
+      "before": "a2b89dd146f0b34da144e5dde1dc71c8c0a62e3f9fae286e3628863c1535e70f",
+      "after": "a2b89dd146f0b34da144e5dde1dc71c8c0a62e3f9fae286e3628863c1535e70f"
+    },
+    "src/cleaning/test_clean.py": {
+      "path": "src/cleaning/test_clean.py",
+      "before": "89923cefbd7775498cbdf3c09287d2ae55adb5a574546712745621ad1a159b5f",
+      "after": "fa81d4ff758000277186d2baa53f3c97af3cb9cb5b5792e8bae392ee1cd19e86"
+    },
+    "src/database/audit28.py": {
+      "path": "src/database/audit.py",
+      "before": "8ac94f58efe337809744de5770d4ed06f3761ea41a1c459b197ae1a8644b3fdd",
+      "after": "85f688dbb038e64518ebbdb0a4acdb03970d13df71e08087d2b7e6c0929d4c29"
+    },
+    "src/database/db24.py": {
+      "path": "src/database/db.py",
+      "before": "43242a09833eae12dcb244daca41af1da70fa18f1bc730170bac860050a39895",
+      "after": "5dc37a132570c318cb6ed5262d36789c695d3c174d87e386f150044509232d56"
+    },
+    "src/database/docs24.py": {
+      "path": "src/database/docs.py",
+      "before": "6f9ff48aa3f4ea12828303600f1bbb4f6bcd7e5430f36d8b9aff0ab69b6d192c",
+      "after": "305e51302c8f59debb7f17c28c7f2b4075327dc56316b70ade34bb4385cbce66"
+    },
+    "src/database/publish26.py": {
+      "path": "src/database/publish.py",
+      "before": "2f8fb135fe2c30f9004dd3f546e5f4d947809c58b27341cf1600ccf7b91d80c5",
+      "after": "7821a55a3e6a42c0c51a5fd5c2d7fa742a6129688513259e18889f852e05f01f"
+    },
+    "src/database/query27.py": {
+      "path": "src/database/query.py",
+      "before": "c77c1d4694536ab483ac337f04cef27f3f41fe3d862ad797144f22dc2693025e",
+      "after": "2604ed4296526da0bb81403afe93b579622687d1bc92b504118674232a79cebf"
+    },
+    "src/database/query_example.py": {
+      "path": "src/database/query_example.py",
+      "before": "04b98f3e3ce2d6820d9ce57da9278536312994640cb959aa832ce1767529e7d3",
+      "after": "356b139b706d4d644154698948bcfa26bee8b085b6caff3f03ac8e697443cbf5"
+    },
+    "src/database/report28.py": {
+      "path": "src/database/report.py",
+      "before": "07275809bc74ff0c91246ce24e2230916ad3d1fec03de6013a2ac766b6cedf81",
+      "after": "c8a106c111d45d3d83b4ab87cedab56fe890468284e26d311ae56c30f9da45f3"
+    },
+    "src/database/schema24.py": {
+      "path": "src/database/schema.py",
+      "before": "823d44f4c494780f559f47fdc2fd03bf33de2f5a767679126400d401813a6dbd",
+      "after": "823d44f4c494780f559f47fdc2fd03bf33de2f5a767679126400d401813a6dbd"
+    },
+    "src/database/test_db24.py": {
+      "path": "src/database/test_db.py",
+      "before": "0767a6d6c239754fd2ca735c3b16a12777f39aa360f80d39ecba2fb38f744558",
+      "after": "d1fa7945857814f94388f10eed21c236bb1c8e2fc902d1529b43088c02a634b2"
+    },
+    "src/query/app.py": {
+      "path": "src/query/app.py",
+      "before": "7ba325bd7b75e6785c47f3664da1b641e32ab1d0d73fbacfb3377c109f317f23",
+      "after": "4f06d9a44a9a10129c09a9cb66f7e6d933557a49a9d3a2e7325d1bac6ed74525"
+    },
+    "src/query/browser29.py": {
+      "path": "src/query/query_browser.py",
+      "before": "625740867874d7ade5bd413403427239bbefe901a3aa7553717dfd2bee2e130b",
+      "after": "f78feab13c5beed8a07a4550c3fef89cd4a14c877b3b538ec12b31530c5ca5c1"
+    },
+    "src/query/build29.py": {
+      "path": "src/query/build.py",
+      "before": "f3191da0a35765e81beef5b57982ae1a6d495190a43ebfb4de509d2b445a75b9",
+      "after": "6b15a47717b52c2d2aaed7e903a36f06de0992da33a22aacbf213d0f307d5ea6"
+    },
+    "src/query/cases29.py": {
+      "path": "src/query/query_cases.py",
+      "before": "d53694db87a1e67bd416e2158d7a4929f8e45383ef8ac2d6d2c555a2718b0601",
+      "after": "c8f609b3f6a01fc49e6f168db9ce4d9b74ef60799140b4d62dc07d6612081151"
+    },
+    "src/query/catalog29.py": {
+      "path": "src/query/query_catalog.py",
+      "before": "70cb23bcb192db82333f8ea1da511fe672145af0015ef2cf4808f6ae3e809444",
+      "after": "1332db1918f639c49518aa50ef5c9935aa43ab87009dc5956a51d225c947b3f1"
+    },
+    "src/query/chain29.py": {
+      "path": "src/query/chain.py",
+      "before": "2c7a2780c60ec5f12ea662c55b25dc9e8fe0b538c46ec95b7a2870e6d3ab9031",
+      "after": "8f5ec3b250d39d7b227bcbc5741150ee40f5a26e12f9d3e98e04479e541442ee"
+    },
+    "src/query/chat.py": {
+      "path": "src/query/chat.py",
+      "before": "f2ecfaeb01a56d445733708606d9b8d23ed54a0ea93338df92261aae286488a1",
+      "after": "6c227a7cf97c9a4f6f50e9938f4d5357328e94be7e9271058dee489f84b14d64"
+    },
+    "src/query/engine29.py": {
+      "path": "src/query/engine.py",
+      "before": "7e61e6ad1baaa4f811a87e6f130a83646d17da06f8da9c3e92819ad340e0dc38",
+      "after": "135dc5393994ae3a76128504ab643b82c148cfb396158b50f8a8b32b2f65891c"
+    },
+    "src/query/evaluation.py": {
+      "path": "src/query/evaluation.py",
+      "before": "ae1082e197b96228e53f8050bc2ae02db3c1fa989993ea0ca4bb0a2a1e6fdaf9",
+      "after": "d53b730d08b823eb16252cad260d8f25d57793d037c90dffe2b384d8eccd9802"
+    },
+    "src/query/intent29.py": {
+      "path": "src/query/intent.py",
+      "before": "362df62748f58e46356519c7a37d01a22331142f7063e11c82d833f24db7ffa5",
+      "after": "bdda90fdbb88979d204e6baeb9cb9a233715ee128c480100bc0c97d85719827c"
+    },
+    "src/query/model29.py": {
+      "path": "src/query/model.py",
+      "before": "37f1b73e0fe243c7e8972918a3ad417d6ddd4f02108513f0dd7c72758fa3aa88",
+      "after": "6e8ed1ab62a09f6afd27a2ec98d6f996b20b733af855cd1267864bd5bd5b617b"
+    },
+    "src/query/probe29.py": {
+      "path": "src/query/query_probe.py",
+      "before": "31ef25dd2f83554561508455179a7a321de1e70b86f6bbe783d839f47ac28c9f",
+      "after": "80ac44693e80c65dd0dc7a3b954d165d41ab5065f85ae7783bda18367ba8d010"
+    },
+    "src/query/README.md": {
+      "path": "src/query/README.md",
+      "before": "809704af54fb6108d678eef0167da7289eadfa66b340bc3e736e7ac497848526",
+      "after": "1d19a0cd8f8b7768e61428f6253fe6b3174fb1c53861fa3212f5cc85edfb727a"
+    },
+    "src/query/report29.py": {
+      "path": "src/query/query_report.py",
+      "before": "d110b7b5f32853fd80495b75e2acfde8e9b295bfbe31ad4951f4ce42aa162ecb",
+      "after": "9ddcadbeca988cdec20e55cc3a29d0385484a1357e5f97931f1d8956ca82d6c8"
+    },
+    "src/query/run29.py": {
+      "path": "src/query/run_query.py",
+      "before": "eacbd49da0ae7105f13ba6f38142e232c216bb8da0db299ea56ac4914a724aea",
+      "after": "4f49d0541a746f9fcb0c03f0b3d0f1145a8bfe1b9a684e57fefcfb7e2230c02a"
+    },
+    "src/query/service29.py": {
+      "path": "src/query/service.py",
+      "before": "774c6278300ce220dac4a8e108d6d15c57f39eab87914e62971346c7c005d195",
+      "after": "f1d1bb88d29dc459621f18fd031a2f3cfd07cb4126b57f62019cf7886708bff9"
+    },
+    "src/query/test29.py": {
+      "path": "src/query/test_query.py",
+      "before": "9362cc63fd051485d40a47d1af156261225479807ac4355007c1cc052b6d8f31",
+      "after": "a37a36aebae075080ada2219f910a3eef553898f6df182bb94201f4678bd553d"
+    },
+    "src/query/knowledge/examples.version": {
+      "path": "src/query/knowledge/examples.version",
+      "before": "460b4f06223d9b893015a4bb527e184af016c06af901478e78f1bbf1ba9c3c1b",
+      "after": "513c22d4db00e77d9446b38e4f4632d6b2830080c40f77951747f46ed3fd7644"
+    },
+    "src/query/knowledge/manifest.json": {
+      "path": "src/query/knowledge/manifest.json",
+      "before": "f1c1a2117ddbfcf73da59a5685f74e418dcc71ab7664dd3d74a65f47a358d0e4",
+      "after": "80e004172dccd2047f681b2e2649d25b0af53df774632545ad382dd8277b381b"
+    },
+    "src/query/web/app.js": {
+      "path": "src/query/web/app.js",
+      "before": "18954349bc6d3bd6f006c60190de0d8bcafe9f4253e48ca0da8c20279d2015a2",
+      "after": "43e41d46335215b0b1ae5650b1230110c60947799d37004014721d0476290ffb"
+    }
+  }
+}

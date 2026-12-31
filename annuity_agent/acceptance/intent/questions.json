@@ -1,0 +1,2221 @@
+{
+  "db": "1f1c43c78a96d877a99995c616914f385856a222bbd854b95377cff449637bec",
+  "count": 89,
+  "cases": [
+    {
+      "id": "C01",
+      "cat": "指代",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商基金2025Q3占全市场份额多少？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "易方达和它相比呢？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M04",
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8.235608",
+                "2.147583"
+              ],
+              "records": [
+                339,
+                341
+              ],
+              "delta": "6.088025",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "反过来呢？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06",
+                "M04"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583",
+                "8.235608"
+              ],
+              "records": [
+                341,
+                339
+              ],
+              "delta": "-6.088025",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "cat": "指代",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商基金2025Q3占全市场份额多少？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "拿刚才问的那一家跟工银瑞信对照一下",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06",
+                "M16"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583",
+                "9.171435"
+              ],
+              "records": [
+                341,
+                351
+              ],
+              "delta": "-7.023852",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "cat": "指代",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3南方基金单一固收当年累计收益率",
+          "expect": [
+            {
+              "metric": "return_pct",
+              "ids": [
+                "M03"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.48"
+              ],
+              "records": [
+                3506
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "博时比上面这家高几个百分点？",
+          "expect": [
+            {
+              "metric": "return_pct",
+              "ids": [
+                "M08",
+                "M03"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.15",
+                "2.48"
+              ],
+              "records": [
+                3737,
+                3506
+              ],
+              "delta": "-0.33",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "cat": "指代",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商基金2025Q3占全市场份额多少？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "中信证券跟刚查过的这位谁占得多？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M11",
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "4.280475",
+                "2.147583"
+              ],
+              "records": [
+                346,
+                341
+              ],
+              "delta": "2.132892",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "cat": "指代",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3国寿养老和泰康资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "易方达跟后者的差距呢？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M04",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8.235608",
+                "17.169211"
+              ],
+              "records": [
+                339,
+                352
+              ],
+              "delta": "-8.933603",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "cat": "指代",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "只留后面那个",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "11802598.60"
+              ],
+              "records": [
+                337
+              ],
+              "delta": null,
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "cat": "角色变更",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "招商不动，另外一家改成易方达",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M04"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "33259911.34"
+              ],
+              "records": [
+                341,
+                339
+              ],
+              "delta": "-24586790.62",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "cat": "角色变更",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "前面那个先不管了，把剩下的和易方达放一起看看",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M02",
+                "M04"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "11802598.60",
+                "33259911.34"
+              ],
+              "records": [
+                337,
+                339
+              ],
+              "delta": "-21457312.74",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "cat": "角色变更",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3国寿养老和泰康资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "泰康保留，国寿的位置给建信养老金",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M20",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "1.344874",
+                "17.169211"
+              ],
+              "records": [
+                355,
+                352
+              ],
+              "delta": "-15.824337",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "cat": "角色变更",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "把华夏拿掉，补上嘉实",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M05"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "7258801.32"
+              ],
+              "records": [
+                341,
+                340
+              ],
+              "delta": "1414319.40",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "cat": "角色变更",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3国寿养老和泰康资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "前两家都留着，再把太平养老也放进来",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17",
+                "M14"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211",
+                "2.127370"
+              ],
+              "records": [
+                354,
+                352,
+                349
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "cat": "角色变更",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "就看排在我问句最前面的那家",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "cat": "顺序",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "让华夏排在前面再算一遍差额",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M02",
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "11802598.60",
+                "8673120.72"
+              ],
+              "records": [
+                337,
+                341
+              ],
+              "delta": "3129477.88",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "cat": "顺序",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3国寿养老和泰康资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "两边的位置互换一下",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M17",
+                "M19"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "17.169211",
+                "12.809849"
+              ],
+              "records": [
+                352,
+                354
+              ],
+              "delta": "4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "cat": "顺序",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "以华夏减招商的顺序给我",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M02",
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "11802598.60",
+                "8673120.72"
+              ],
+              "records": [
+                337,
+                341
+              ],
+              "delta": "3129477.88",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "cat": "同时修改",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "第二家换成博时，季度退一季",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M08"
+              ],
+              "quarter": "2025Q2",
+              "values": [
+                "8464982.14",
+                "5024339.30"
+              ],
+              "records": [
+                2565,
+                2567
+              ],
+              "delta": "3440642.84",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "cat": "同时修改",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3国寿养老和泰康资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "把第一家换成平安养老，时间改到2025Q1",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M13",
+                "M17"
+              ],
+              "quarter": "2025Q1",
+              "values": [
+                "9.227228",
+                "17.259575"
+              ],
+              "records": [
+                515,
+                519
+              ],
+              "delta": "-8.032347",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "cat": "同时修改",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "后者改成南方，这次比市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06",
+                "M03"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583",
+                "6.784577"
+              ],
+              "records": [
+                341,
+                338
+              ],
+              "delta": "-4.636994",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "cat": "同时修改",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "还是这两家，往前推两个季度",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q1",
+              "values": [
+                "8311514.72",
+                "11654460.76"
+              ],
+              "records": [
+                508,
+                504
+              ],
+              "delta": "-3342946.04",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "cat": "同时修改",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3南方基金单一固收当年累计收益率",
+          "expect": [
+            {
+              "metric": "return_pct",
+              "ids": [
+                "M03"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.48"
+              ],
+              "records": [
+                3506
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "同样的口径，改看去年的同一个季度",
+          "expect": [
+            {
+              "metric": "return_pct",
+              "ids": [
+                "M03"
+              ],
+              "quarter": "2024Q3",
+              "values": [
+                "2.38"
+              ],
+              "records": [
+                214
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "cat": "同时修改",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3国寿养老和泰康资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "12.809849",
+                "17.169211"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-4.359362",
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "两家不变，改看2025Q2管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q2",
+              "values": [
+                "49579997.26",
+                "64847776.96"
+              ],
+              "records": [
+                2578,
+                2576
+              ],
+              "delta": "-15267779.70",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3招商在整个行业里分到了多大一块蛋糕？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q2博时基金手上负责打理的年金一共多少钱？",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08"
+              ],
+              "quarter": "2025Q2",
+              "values": [
+                "5024339.30"
+              ],
+              "records": [
+                2567
+              ],
+              "delta": null,
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3全行业每一百元年金资产中有几元是易方达管的？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M04"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8.235608"
+              ],
+              "records": [
+                339
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3有多少家单位参加了企业年金？",
+          "expect": [
+            {
+              "metric": "enterprise_count",
+              "ids": [],
+              "quarter": "2025Q3",
+              "values": [
+                "175120"
+              ],
+              "records": [
+                363
+              ],
+              "delta": null,
+              "unit": "个"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3全国一共多少职工加入了企业年金？",
+          "expect": [
+            {
+              "metric": "employee_wan",
+              "ids": [],
+              "quarter": "2025Q3",
+              "values": [
+                "3332.05"
+              ],
+              "records": [
+                363
+              ],
+              "delta": null,
+              "unit": "个"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "截至2025Q3，企业年金全国总共攒下了多少亿元？",
+          "expect": [
+            {
+              "metric": "accumulated_yi",
+              "ids": [],
+              "quarter": "2025Q3",
+              "values": [
+                "40880.06"
+              ],
+              "records": [
+                363
+              ],
+              "delta": null,
+              "unit": "个"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "cat": "指标语言",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3华夏基金名下有几个投资组合？",
+          "expect": [
+            {
+              "metric": "portfolio_count",
+              "ids": [
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "125"
+              ],
+              "records": [
+                337
+              ],
+              "delta": null,
+              "unit": "个"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "cat": "多任务",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "国寿养老和泰康资产2025Q3管理规模和单一固收当年累计收益率谁高？",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "51733213.08",
+                "69338714.89"
+              ],
+              "records": [
+                354,
+                352
+              ],
+              "delta": "-17605501.81",
+              "unit": "万元"
+            },
+            {
+              "metric": "return_pct",
+              "ids": [
+                "M19",
+                "M17"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.39",
+                "2.28"
+              ],
+              "records": [
+                4276,
+                4178
+              ],
+              "delta": "0.11",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "cat": "多任务",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "第二家改成嘉实，规模之外再列单一固收当年累计收益率",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M05"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "7258801.32"
+              ],
+              "records": [
+                341,
+                340
+              ],
+              "delta": "1414319.40",
+              "unit": "万元"
+            },
+            {
+              "metric": "return_pct",
+              "ids": [
+                "M06",
+                "M05"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "1.58",
+                "0.87"
+              ],
+              "records": [
+                3639,
+                3597
+              ],
+              "delta": "0.71",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "cat": "多任务",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3招商与华夏的管理规模和市场份额都给我",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            },
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583",
+                "2.922484"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-0.774901",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "cat": "否定",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3招商和华夏，不要管理规模，只要市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583",
+                "2.922484"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-0.774901",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "cat": "否定",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "别列市场份额，我只关心2025Q3平安养老的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M13"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "38158391.56"
+              ],
+              "records": [
+                348
+              ],
+              "delta": null,
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "易方达和它比呢？",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商基金2025Q3占全市场份额多少？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "招商银行跟它比呢？",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商和华夏2025Q3管理规模比较",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M06",
+                "M02"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "8673120.72",
+                "11802598.60"
+              ],
+              "records": [
+                341,
+                337
+              ],
+              "delta": "-3129477.88",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "改成百分比",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "2025Q3华夏基金与远帆资管管理规模比较",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C38",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "它跟博时相比呢？",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C39",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "招商基金2025Q3占全市场份额多少？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M06"
+              ],
+              "quarter": "2025Q3",
+              "values": [
+                "2.147583"
+              ],
+              "records": [
+                341
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "把刚才那个跟中金证券比一下",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C40",
+      "cat": "拒绝与澄清",
+      "split": "dev",
+      "turns": [
+        {
+          "question": "华夏基金2025Q3收益率是多少",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C41",
+      "cat": "指代",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2025Q4长江养老市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M18"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "4.424358"
+              ],
+              "records": [
+                2744
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "新华养老相较于刚才查询的那一家公司呢？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M22",
+                "M18"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "0.117873",
+                "4.424358"
+              ],
+              "records": [
+                2748,
+                2744
+              ],
+              "delta": "-4.306485",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C42",
+      "cat": "角色变更",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "把银华的位置留给富国，博时照旧",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M07"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "12716996.22"
+              ],
+              "records": [
+                2901,
+                2900
+              ],
+              "delta": "-7769862.49",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C43",
+      "cat": "顺序",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "读数顺序倒过来，差额也重新算",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M09",
+                "M08"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "1203564.83",
+                "4947133.73"
+              ],
+              "records": [
+                2902,
+                2901
+              ],
+              "delta": "-3743568.90",
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C44",
+      "cat": "同时修改",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "首家换为嘉实，然后两家都看前一个季度的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M05",
+                "M09"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "1.733652",
+                "0.293191"
+              ],
+              "records": [
+                2731,
+                2735
+              ],
+              "delta": "1.440461",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C45",
+      "cat": "同时修改",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2025Q4长江养老市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M18"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "4.424358"
+              ],
+              "records": [
+                2744
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "保持这个指标，时点往前挪两季",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M18"
+              ],
+              "quarter": "2025Q2",
+              "values": [
+                "4.317467"
+              ],
+              "records": [
+                2577
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C46",
+      "cat": "多任务",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "保留博时，用中金公司顶替银华，顺便把市场份额也列出来",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M10"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "6156068.18"
+              ],
+              "records": [
+                2901,
+                2903
+              ],
+              "delta": "-1208934.45",
+              "unit": "万元"
+            },
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M08",
+                "M10"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "1.168136",
+                "1.453594"
+              ],
+              "records": [
+                2901,
+                2903
+              ],
+              "delta": "-0.285458",
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C47",
+      "cat": "指标语言",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2025Q4整个行业的年金资产里，每一百块有多少块归平安养老管理？",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M13"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "9.496438"
+              ],
+              "records": [
+                2739
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C48",
+      "cat": "否定",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2025Q4不用管管理规模，只查华泰资产的市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M12"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "2.917613"
+              ],
+              "records": [
+                2738
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C49",
+      "cat": "拒绝与澄清",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "跟它比，华泰资产怎么样？",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C50",
+      "cat": "拒绝与澄清",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2025Q4长江养老市场份额",
+          "expect": [
+            {
+              "metric": "share_pct",
+              "ids": [
+                "M18"
+              ],
+              "quarter": "2025Q4",
+              "values": [
+                "4.424358"
+              ],
+              "records": [
+                2744
+              ],
+              "delta": null,
+              "unit": "个百分点"
+            }
+          ]
+        },
+        {
+          "question": "改跟华夏银行对照一下",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C51",
+      "cat": "拒绝与澄清",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "保持第二家，第一家改成远帆资管",
+          "expect": []
+        }
+      ]
+    },
+    {
+      "id": "C52",
+      "cat": "角色变更",
+      "split": "hold",
+      "turns": [
+        {
+          "question": "2026Q1博时基金与银华基金的管理规模",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M08",
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "4947133.73",
+                "1203564.83"
+              ],
+              "records": [
+                2901,
+                2902
+              ],
+              "delta": "3743568.90",
+              "unit": "万元"
+            }
+          ]
+        },
+        {
+          "question": "把第一个从名单去掉，只看另一位",
+          "expect": [
+            {
+              "metric": "assets_wan",
+              "ids": [
+                "M09"
+              ],
+              "quarter": "2026Q1",
+              "values": [
+                "1203564.83"
+              ],
+              "records": [
+                2902
+              ],
+              "delta": null,
+              "unit": "万元"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
